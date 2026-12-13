@@ -7,6 +7,9 @@ __pycache__/
 .ipynb_checkpoints/
 # bí mật — không bao giờ đưa lên repo
 .env
+.env.*
+*.pem
+*.p12
 *.key
 credentials*.json
 # tạm

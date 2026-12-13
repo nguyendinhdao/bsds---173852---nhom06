@@ -4,7 +4,7 @@ kiem_tra_truoc_khi_nop.py — Rà soát tự động danh mục 10 mục của s
     python releases/kiem_tra_truoc_khi_nop.py              # chỉ kiểm tra
     python releases/kiem_tra_truoc_khi_nop.py --manifest   # kiểm tra và ghi releases/v1.0.0/MANIFEST_SHA256.csv
 
-Các mục cần thao tác trên GitHub (công khai repo, Release) không kiểm tra được ở đây và được đánh dấu "nhóm tự làm".
+Các mục cần xác nhận thủ công hoặc đối chiếu trên GitHub được đánh dấu "nhóm tự làm".
 """
 import argparse, csv, hashlib, re, sys
 from pathlib import Path
@@ -41,29 +41,35 @@ for d in docs:
     t = p.read_text(encoding="utf-8")
     if len(t.split()) < 300 or re.search(r"\bTODO\b|\bTBD\b|lorem ipsum", t, re.I): bad.append(d)
 group = sum((ROOT / "docs" / d).read_text(encoding="utf-8").count("nhóm điền") for d in docs if (ROOT / "docs" / d).exists())
-report(3, "8 biểu mẫu docs/01–08 có nội dung", not bad, ("8/8 có nội dung" + (f"; còn {group} ô 'nhóm điền' trong docs/08" if group else "")) if not bad else f"trống/thiếu: {bad}")
+report(3, "8 biểu mẫu docs/01–08 có nội dung", False if bad else None,
+       f"trống/thiếu: {bad}" if bad else
+       f"8/8 có nội dung, {group} ô phân công chưa điền. Cần kiểm tra các mục còn chờ xác nhận.")
 
 # 4. Từ điển dữ liệu khớp tên cột
 dd = (ROOT / "data" / "DATA_DICTIONARY.md").read_text(encoding="utf-8")
 cols_dd = re.findall(r"^\| `([^`]+)` \|", dd, re.M)
 with open(ROOT / "data" / "processed" / "tap_phan_tich_gop_903.csv", encoding="utf-8") as f:
     cols = next(csv.reader(f))
-report(4, "Từ điển dữ liệu khớp 100% tên cột", cols_dd == cols, f"{len(cols_dd)}/{len(cols)} cột, đúng thứ tự" if cols_dd == cols else f"lệch: {set(cols) ^ set(cols_dd)}")
+report(4, "Từ điển khớp tên cột của tập phân tích gộp", cols_dd == cols, f"{len(cols_dd)}/{len(cols)} cột, đúng thứ tự" if cols_dd == cols else f"lệch: {set(cols) ^ set(cols_dd)}")
 
 # 5. Trích dẫn đã kiểm chứng
 lr = (ROOT / "docs" / "03_LITERATURE_REVIEW_TEMPLATE.md").read_text(encoding="utf-8")
 rows = re.findall(r"^\| (\d+) \| .*? \| (khớp[^|]*) \|", lr, re.M)
-report(5, "Trích dẫn trong docs/03 đã kiểm chứng tồn tại", len(rows) >= 22, f"{len(rows)} tài liệu có kết quả 'khớp' ở mục 4")
+report(5, "Hồ sơ xác minh trích dẫn trong docs/03", len(rows) >= 22, f"{len(rows)} tài liệu có kết quả 'khớp' ở mục 4")
 
 # 6. Kiểm định có giả định + KTC
 need6 = ["04_box_tidwell.csv", "05_vif.csv", "07_OR_khi_bo_diem_anh_huong.csv", "02_kiem_dinh_little_mcar.csv"]
 m6 = [x for x in need6 if not (ROOT / "reports" / "ket_qua" / "bo_sung" / x).exists()]
-report(6, "Kiểm tra giả định, báo KTC/cỡ ảnh hưởng", not m6, "Box–Tidwell, VIF, Cook, Little có kết quả; KTC 95% trong mọi bảng kết quả chính" if not m6 else f"thiếu {m6}")
+report(6, "Kiểm tra giả định, báo KTC/cỡ ảnh hưởng", False if m6 else None,
+       f"thiếu {m6}" if m6 else
+       "Có tệp kết quả Box–Tidwell, VIF, Cook và Little. Cần đối chiếu KTC hoặc cỡ ảnh hưởng của từng phép kiểm định.")
 
 # 7. Khai báo AI + prompts
 ai = (ROOT / "docs" / "AI_USAGE_DECLARATION.md").exists() and (ROOT / "prompts" / "PROMPT_LOG.md").exists()
 npr = len(re.findall(r"^### P\d+", (ROOT / "prompts" / "PROMPT_LOG.md").read_text(encoding="utf-8"), re.M)) if ai else 0
-report(7, "Khai báo AI và lịch sử prompt", ai, f"AI_USAGE_DECLARATION.md + {npr} prompt (phần ký xác nhận do nhóm điền)")
+report(7, "Khai báo AI và lịch sử prompt", None if ai else False,
+       f"Có bản khai và {npr} mục prompt. Thành viên xác nhận tính đầy đủ, việc kiểm chứng và chữ ký."
+       if ai else "thiếu bản khai hoặc nhật ký prompt")
 
 # 8. Claim register liên kết bằng chứng
 cr = list(csv.DictReader(open(ROOT / "claims" / "CLAIM_REGISTER.csv", encoding="utf-8-sig")))
@@ -87,8 +93,8 @@ for p in ROOT.rglob("*"):
         if e.endswith("hust.edu.vn"): author_mails.add(e); continue  # e-mail tác giả/GVHD in trên bài báo: chủ ý, không phải dữ liệu bệnh nhân
         if not e.endswith("example.com") and "noreply" not in e: emails.append(f"{p.relative_to(ROOT)}: {e}")
 envs = [str(p.relative_to(ROOT)) for p in ROOT.rglob(".env*") if ".git" not in p.parts]
-report(9, "Không rò rỉ khóa API / thông tin nhạy cảm", not hits and not envs and not emails,
-       f"không có khóa API hay tệp .env; dữ liệu chỉ gồm bản demo PhysioNet đã ẩn danh; {len(author_mails)} e-mail @hust.edu.vn của tác giả/GVHD in trên bài báo (chủ ý)" if not hits and not envs and not emails else f"khóa: {hits}; .env: {envs}; e-mail: {emails[:5]}")
+report(9, "Quét mẫu khóa API, tệp .env và địa chỉ e-mail", not hits and not envs and not emails,
+       f"không thấy mẫu khóa phổ biến hay tệp .env trong phạm vi quét; {len(author_mails)} e-mail @hust.edu.vn của tác giả/GVHD in trên bài báo (chủ ý)" if not hits and not envs and not emails else f"khóa: {hits}; .env: {envs}; e-mail: {emails[:5]}")
 
 # 10. Release
 pk = ROOT / ".git" / "packed-refs"

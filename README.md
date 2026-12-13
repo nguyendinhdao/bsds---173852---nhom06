@@ -65,12 +65,13 @@ Chạy notebook và script trên máy cục bộ. Dùng [script dựng poster](n
 **Yêu cầu:** Python 3.13; Node.js ≥ 18 (chỉ để dựng file bài báo .docx); LibreOffice (tuỳ chọn, để xuất PDF).
 
 ```bash
-git clone <URL repo của nhóm> && cd AKI_ICU_Nhom6
+git clone https://github.com/nguyendinhdao/AKI_ICU_Research_Nhom6.git
+cd AKI_ICU_Research_Nhom6
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-npm install                                             # gói docx 9.8.1 cho bài báo
+npm ci                                                  # cài theo package-lock.json
 
-# chạy toàn bộ, đúng thứ tự (khoảng 5 phút)
+# chạy lần lượt 7 notebook
 python notebooks/run_all.py
 ```
 
@@ -91,7 +92,7 @@ Chạy `python releases/kiem_tra_truoc_khi_nop.py` để đối chiếu hồ sơ
 | `notebooks/` | Notebook 01–07, `src/` (mã), `run_all.py` |
 | `prompts/` | Nhật ký prompt đã dùng với AI, kèm lý do |
 | `claims/` | `CLAIM_REGISTER.csv`, minh chứng từng con số trên slide và bài báo, bảng các điểm đã hiệu chỉnh |
-| `reports/` | `ket_qua/` (bảng), `hinh/` (hình), `slide/`, `bai_bao/`, `poster/` |
+| `reports/` | `ket_qua/` (bảng) và `hinh/` (hình). Các script tạo lại tệp trong `slide/`, `bai_bao/` và `poster/`. Bài báo và slide đã xuất có trong bản [v1.0.0](https://github.com/nguyendinhdao/AKI_ICU_Research_Nhom6/tree/v1.0.0/reports). |
 | `releases/` | `v1.0.0/`: ghi chú phát hành, manifest SHA-256; `ISSUES_VA_MILESTONES.md`: lệnh `gh` cho quy trình nhóm; `kiem_tra_truoc_khi_nop.py` |
 
 ## 5. Giới hạn của nghiên cứu (Limitations)

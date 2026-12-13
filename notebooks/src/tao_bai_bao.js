@@ -305,6 +305,7 @@ const doc = new Document({
 });
 Packer.toBuffer(doc).then((buf) => {
   const out = path.join(ROOT, "reports", "bai_bao", "Bai_bao_AKI_ICU_Nhom6.docx");
+  fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, buf);
   console.log("Đã ghi", path.relative(ROOT, out));
 });
