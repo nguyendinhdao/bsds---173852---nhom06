@@ -60,7 +60,7 @@ flowchart LR
 
 ## 4. Cài đặt và thực thi (Setup Instructions)
 
-Chạy notebook và script trên máy cục bộ. Xem [poster PDF và lệnh dựng lại](reports/poster/README.md).
+Chạy notebook và script trên máy cục bộ. Dùng [script dựng poster](notebooks/src/tao_poster.py) để xuất PDF khổ A4 từ số liệu và hình đã lưu trong kho.
 
 **Yêu cầu:** Python 3.13; Node.js ≥ 18 (chỉ để dựng file bài báo .docx); LibreOffice (tuỳ chọn, để xuất PDF).
 

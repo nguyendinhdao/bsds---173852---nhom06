@@ -65,6 +65,7 @@ def main():
     fig.text(0.065, 0.055, "Nguồn dữ liệu · PhysioNet: MIMIC-IV Demo 2.2 và eICU-CRD Demo 2.0.1",
              color=NAVY, fontsize=9)
 
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUTPUT, metadata={"Title": "AKI–ICU · Poster Nhóm 6", "CreationDate": None})
     plt.close(fig)
     print(OUTPUT.relative_to(ROOT))
