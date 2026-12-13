@@ -1,7 +1,7 @@
 # 01 · Câu hỏi lâm sàng (Clinical Question)
 
 **Đề tài:** Phân tích các yếu tố nguy cơ dẫn đến tổn thương thận cấp tính ở bệnh nhân ICU bằng hồi quy đa biến và kiểm chuẩn mô hình
-**Nhóm 6:** Phạm Văn Bình (202414475), Nguyễn Đình Đạo (202414478) · GVHD: TS. Trần Anh Vũ, ThS. Hoàng Quang Huy
+**Nhóm 6:** Phạm Văn Bình (202414475), Nguyễn Đình Đạo (202414478) · GVHD: TS. Trần Anh Vũ, TS. Hoàng Quang Huy
 
 ## 1. Bối cảnh (Background)
 
