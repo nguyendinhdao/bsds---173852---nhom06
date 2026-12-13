@@ -4,6 +4,10 @@ Bản khai ghi lại các quyết định nghiên cứu của Nhóm 6, phần vi
 
 ## 1. Công việc của nhóm và phần hỗ trợ theo giai đoạn
 
+Nhóm trực tiếp thực hiện và hoàn thiện phần phân tích trong [`notebooks/`](../notebooks/) và phần trình bày kết quả trong [`reports/`](../reports/). Trong quá trình làm notebook, nhóm dùng AI để hỗ trợ viết và rà soát một số phần mã, chạy các bước đối chiếu kết quả và đề xuất cách sửa. Khi viết báo cáo, nhóm dùng AI để gợi ý bố cục, hỗ trợ soạn bản nháp, góp ý cách diễn giải và hỗ trợ đối chiếu số liệu với các bảng kết quả.
+
+Đối với các phần khác của hồ sơ, AI hỗ trợ soạn tài liệu, tra cứu tài liệu tham khảo và kiểm tra sự nhất quán giữa mã, bảng kết quả và minh chứng. Mục 3.2 ghi riêng các bước kiểm chứng cần thành viên xác nhận.
+
 | Giai đoạn | Công việc và quyết định của nhóm | Phần có hỗ trợ từ AI |
 |---|---|---|
 | **Thiết kế nghiên cứu trên MIMIC, tuần 8–10** | Nhóm chọn câu hỏi dự báo tín hiệu tăng creatinine huyết thanh, lấy dữ liệu đầu vào trong 24 giờ đầu và xác định kết cục ở giờ 24–72. Bản phân tích của nhóm đã có tiêu chí loại trừ, 9 đặc trưng, các mô hình P0 và M0–M3, mức phạt L2 và seed. [Tiến độ phân tích](05_STATISTICAL_ANALYSIS_PLAN.md#0-lịch-sử-phiên-bản-của-sap-minh-bạch-về-thời-điểm) | Các quyết định này đã có trong báo cáo tuần 8–10. Nhóm gửi báo cáo tuần 8–12 cho Claude rà soát ở giai đoạn sau. [Nhật ký rà soát](../prompts/PROMPT_LOG.md#p01--rà-soát-báo-cáo-tuần-812-tóm-tắt-không-nguyên-văn) |
