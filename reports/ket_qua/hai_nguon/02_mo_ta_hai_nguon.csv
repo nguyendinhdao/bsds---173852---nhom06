@@ -1,0 +1,4 @@
+nguon,n,lop_1,lop_0,ty_le_lop_1,ty_so_0_tren_1,thieu_age_per10,thieu_map_mmhg_median_first24h,thieu_heart_rate_bpm_median_first24h,thieu_bun_mg_dl_median_first24h,thieu_lactate_mmol_l_median_first24h,thieu_vasopressor_recorded_first24h,thieu_map_std_24h,thieu_hr_std_24h,thieu_map_change_second_vs_first,trung_vi_sinh_hieu_0_24h,trung_vi_MAP_0_24h,trung_vi_nhip_tim_0_24h,trung_vi_xet_nghiem_0_24h,trung_vi_SCr_tong_7d_truoc_den_72h
+MIMIC,64,13,51,0.203125,3.923076923076923,0.0,0.0,0.0,0.0,25.0,0.0,0.0,0.0,0.0,172.5,27.0,26.0,31.5,5.0
+eICU,839,90,749,0.10727056019070322,8.322222222222223,0.0,14.0,17.0,64.0,623.0,0.0,15.0,17.0,18.0,70.0,46.0,24.0,18.0,4.0
+Gộp,903,103,800,0.11406423034330011,7.766990291262136,,,,,,,,,,,,,,

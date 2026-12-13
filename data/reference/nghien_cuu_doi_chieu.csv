@@ -1,0 +1,5 @@
+﻿nghien_cuu,du_lieu,n_benh_nhan,ty_le_AKI,bai_toan,mo_hinh,auroc_logistic,auroc,kiem_dinh,nhan_bieu_do,nguon
+"Zimmerman và cs., 2019",MIMIC-III (ICU),23950,"16,5%",X ngày 1 ICU → AKI ngày 2–3 (giống đề tài),Logistic / RF / MLP,0.783,0.796,"CV 5-fold × 10 lần, MICE",Zimmerman 2019 – MLP,https://pmc.ncbi.nlm.nih.gov/articles/PMC6354330
+"Qian và cs., 2021",MIMIC-III (ICU),16013,"24,5%",X 24h đầu → AKI trong 72h,"LR, RF, SVM, XGBoost, LightGBM, CNN",0.736,0.905,"Chia 80/20 một lần, undersampling 1:1",Qian 2021 – LightGBM,https://pmc.ncbi.nlm.nih.gov/articles/PMC7921629
+"Mohamadlou và cs., 2018","Stanford + BIDMC (nội trú, ICU)",300000,–,Dự báo AKI trước 24h,Boosted trees (XGBoost),,0.795,CV 3-fold,Mohamadlou 2018 – XGBoost,https://pmc.ncbi.nlm.nih.gov/articles/PMC6080076
+"Koyner và cs., 2018",EHR ĐH Chicago (nội trú),121158,"14,4%",AKI KDIGO giai đoạn 2 trong 24h,Gradient Boosting Machine,,0.9,Chia phát triển/kiểm định nội bộ,Koyner 2018 – GBM,https://pubmed.ncbi.nlm.nih.gov/29596073/

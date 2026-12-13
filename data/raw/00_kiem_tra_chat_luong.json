@@ -1,0 +1,23 @@
+{
+  "status": "completed_creatinine_only_exploratory; NOT full KDIGO AKI",
+  "n_icu_stays_initial": 140,
+  "n_unique_subjects_initial": 100,
+  "n_screened": 85,
+  "n_preicu_sCr_7d": 70,
+  "n_hospital_scr_followup_24_72": 83,
+  "n_early_scr_signal": 19,
+  "n_eligible_scr_analysis": 64,
+  "n_scr_events": 13,
+  "n_no_scr_events_observed": 51,
+  "n_strict_preicu_scr": 52,
+  "n_strict_events": 10,
+  "n_icu_scr_crosschecked": 881,
+  "n_icu_scr_crosschecked_success": 881,
+  "n_event_sensitivity_missing_data_unresolved": 2,
+  "full_kdigo_including_urine_and_rrt_validated": false,
+  "multivariable_model_converged": true,
+  "cv_design": "RepeatedStratifiedKFold(n_splits=3,n_repeats=2) random_state=20261121",
+  "prediction_pooling": "2 BayesianRidge IterativeImputer posterior draws; average predicted probabilities, NOT Rubin pooling inferential estimates",
+  "bootstrap_draws": 3000,
+  "caveat_hadm_id": "hospital creatinine hadm_id rounded, linked by subject_id and time; all ICU creatinine rows crosschecked"
+}

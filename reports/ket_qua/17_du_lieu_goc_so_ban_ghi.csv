@@ -1,0 +1,10 @@
+bang,so_dong
+hosp/patients,100
+hosp/admissions,275
+icu/icustays,140
+hosp/labevents,107727
+icu/chartevents,668862
+icu/inputevents,20404
+icu/outputevents,9362
+icu/procedureevents,1468
+hosp/diagnoses_icd,4506

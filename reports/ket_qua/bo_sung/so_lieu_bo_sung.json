@@ -1,0 +1,1021 @@
+{
+ "khuyet": {
+  "age_per10": {
+   "ten": "Tuổi",
+   "khuyet_gop_n": 0,
+   "khuyet_gop_pct": 0.0,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 0.0,
+   "khuyet_eICU_y0_pct": 0.0,
+   "khuyet_eICU_y1_pct": 0.0
+  },
+  "map_mmhg_median_first24h": {
+   "ten": "MAP",
+   "khuyet_gop_n": 14,
+   "khuyet_gop_pct": 1.550387596899225,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 1.66865315852205,
+   "khuyet_eICU_y0_pct": 1.8691588785046727,
+   "khuyet_eICU_y1_pct": 0.0
+  },
+  "heart_rate_bpm_median_first24h": {
+   "ten": "Nhịp tim",
+   "khuyet_gop_n": 17,
+   "khuyet_gop_pct": 1.8826135105204873,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 2.026221692491061,
+   "khuyet_eICU_y0_pct": 2.2696929238985315,
+   "khuyet_eICU_y1_pct": 0.0
+  },
+  "bun_mg_dl_median_first24h": {
+   "ten": "BUN",
+   "khuyet_gop_n": 64,
+   "khuyet_gop_pct": 7.087486157253599,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 7.628128724672228,
+   "khuyet_eICU_y0_pct": 8.144192256341789,
+   "khuyet_eICU_y1_pct": 3.3333333333333335
+  },
+  "lactate_mmol_l_median_first24h": {
+   "ten": "Lactate",
+   "khuyet_gop_n": 648,
+   "khuyet_gop_pct": 71.76079734219269,
+   "khuyet_MIMIC_pct": 39.0625,
+   "khuyet_MIMIC_y0_pct": 43.13725490196079,
+   "khuyet_MIMIC_y1_pct": 23.076923076923077,
+   "khuyet_eICU_pct": 74.25506555423122,
+   "khuyet_eICU_y0_pct": 75.56742323097463,
+   "khuyet_eICU_y1_pct": 63.33333333333333
+  },
+  "vasopressor_recorded_first24h": {
+   "ten": "Thuốc vận mạch",
+   "khuyet_gop_n": 0,
+   "khuyet_gop_pct": 0.0,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 0.0,
+   "khuyet_eICU_y0_pct": 0.0,
+   "khuyet_eICU_y1_pct": 0.0
+  },
+  "map_std_24h": {
+   "ten": "SD MAP",
+   "khuyet_gop_n": 15,
+   "khuyet_gop_pct": 1.6611295681063125,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 1.7878426698450536,
+   "khuyet_eICU_y0_pct": 2.0026702269692924,
+   "khuyet_eICU_y1_pct": 0.0
+  },
+  "hr_std_24h": {
+   "ten": "SD nhịp tim",
+   "khuyet_gop_n": 17,
+   "khuyet_gop_pct": 1.8826135105204873,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 2.026221692491061,
+   "khuyet_eICU_y0_pct": 2.2696929238985315,
+   "khuyet_eICU_y1_pct": 0.0
+  },
+  "map_change_second_vs_first": {
+   "ten": "ΔMAP",
+   "khuyet_gop_n": 18,
+   "khuyet_gop_pct": 1.9933554817275747,
+   "khuyet_MIMIC_pct": 0.0,
+   "khuyet_MIMIC_y0_pct": 0.0,
+   "khuyet_MIMIC_y1_pct": 0.0,
+   "khuyet_eICU_pct": 2.1454112038140645,
+   "khuyet_eICU_y0_pct": 2.403204272363151,
+   "khuyet_eICU_y1_pct": 0.0
+  }
+ },
+ "little_mcar": [
+  {
+   "pham_vi": "Gộp",
+   "bien_dua_vao": "9 biến đầu vào",
+   "d2": 180.970339224237,
+   "df": 64,
+   "p": 4.1708569749727134e-13,
+   "so_kieu_khuyet": 12,
+   "n": 903
+  },
+  {
+   "pham_vi": "Gộp",
+   "bien_dua_vao": "9 biến + kết cục y",
+   "d2": 190.2251583830254,
+   "df": 75,
+   "p": 5.6433304854584534e-12,
+   "so_kieu_khuyet": 12,
+   "n": 903
+  },
+  {
+   "pham_vi": "eICU",
+   "bien_dua_vao": "9 biến đầu vào",
+   "d2": 156.92484420583978,
+   "df": 64,
+   "p": 9.045558869934803e-10,
+   "so_kieu_khuyet": 12,
+   "n": 839
+  },
+  {
+   "pham_vi": "eICU",
+   "bien_dua_vao": "9 biến + kết cục y",
+   "d2": 163.75259828262875,
+   "df": 75,
+   "p": 1.4719865352034381e-08,
+   "so_kieu_khuyet": 12,
+   "n": 839
+  },
+  {
+   "pham_vi": "MIMIC",
+   "bien_dua_vao": "9 biến đầu vào",
+   "d2": 21.749571719012355,
+   "df": 8,
+   "p": 0.00540153188500242,
+   "so_kieu_khuyet": 2,
+   "n": 64
+  },
+  {
+   "pham_vi": "MIMIC",
+   "bien_dua_vao": "9 biến + kết cục y",
+   "d2": 22.91169294753037,
+   "df": 9,
+   "p": 0.006397717696302799,
+   "so_kieu_khuyet": 2,
+   "n": 64
+  }
+ ],
+ "chi_bao_khuyet": {
+  "map_mmhg_median_first24h": {
+   "ten": "MAP",
+   "so_khuyet": 14,
+   "pct_khuyet_MIMIC": 0.0,
+   "pct_khuyet_eICU": 1.66865315852205,
+   "su_kien_o_nhom_khuyet": 0,
+   "ty_le_y_khuyet": 0.0,
+   "ty_le_y_co_do": 0.11586051743532058,
+   "p_fisher_y_theo_khuyet": 0.38896280108875714,
+   "p_fisher_khuyet_theo_nguon": 0.6154140413388485,
+   "LR_eICU_khuyet_theo_bien_quan_sat": 3.68086988200011,
+   "df_LR": 2,
+   "p_eICU_khuyet_theo_bien_quan_sat": 0.1587483649166439,
+   "OR_y_theo_khuyet_hc_nguon": NaN,
+   "OR_lo": NaN,
+   "OR_hi": NaN,
+   "p_OR": NaN
+  },
+  "heart_rate_bpm_median_first24h": {
+   "ten": "Nhịp tim",
+   "so_khuyet": 17,
+   "pct_khuyet_MIMIC": 0.0,
+   "pct_khuyet_eICU": 2.026221692491061,
+   "su_kien_o_nhom_khuyet": 0,
+   "ty_le_y_khuyet": 0.0,
+   "ty_le_y_co_do": 0.1162528216704289,
+   "p_fisher_y_theo_khuyet": 0.24347833919939382,
+   "p_fisher_khuyet_theo_nguon": 0.6255126339263766,
+   "LR_eICU_khuyet_theo_bien_quan_sat": 16.376457232725755,
+   "df_LR": 2,
+   "p_eICU_khuyet_theo_bien_quan_sat": 0.00027790572614762456,
+   "OR_y_theo_khuyet_hc_nguon": NaN,
+   "OR_lo": NaN,
+   "OR_hi": NaN,
+   "p_OR": NaN
+  },
+  "bun_mg_dl_median_first24h": {
+   "ten": "BUN",
+   "so_khuyet": 64,
+   "pct_khuyet_MIMIC": 0.0,
+   "pct_khuyet_eICU": 7.628128724672229,
+   "su_kien_o_nhom_khuyet": 3,
+   "ty_le_y_khuyet": 0.046875,
+   "ty_le_y_co_do": 0.11918951132300358,
+   "p_fisher_y_theo_khuyet": 0.10025588435831986,
+   "p_fisher_khuyet_theo_nguon": 0.018623901542074345,
+   "LR_eICU_khuyet_theo_bien_quan_sat": 10.089992700253617,
+   "df_LR": 2,
+   "p_eICU_khuyet_theo_bien_quan_sat": 0.006441483874406997,
+   "OR_y_theo_khuyet_hc_nguon": 0.38892029395138555,
+   "OR_lo": 0.11946647851033416,
+   "OR_hi": 1.2661208142512363,
+   "p_OR": 0.11684524405941848
+  },
+  "lactate_mmol_l_median_first24h": {
+   "ten": "Lactate",
+   "so_khuyet": 648,
+   "pct_khuyet_MIMIC": 39.0625,
+   "pct_khuyet_eICU": 74.25506555423122,
+   "su_kien_o_nhom_khuyet": 60,
+   "ty_le_y_khuyet": 0.09259259259259259,
+   "ty_le_y_co_do": 0.16862745098039217,
+   "p_fisher_y_theo_khuyet": 0.0016632083506011477,
+   "p_fisher_khuyet_theo_nguon": 2.080824316309599e-08,
+   "LR_eICU_khuyet_theo_bien_quan_sat": 15.643759903625437,
+   "df_LR": 2,
+   "p_eICU_khuyet_theo_bien_quan_sat": 0.0004008673626576684,
+   "OR_y_theo_khuyet_hc_nguon": 0.5392324330330032,
+   "OR_lo": 0.34953868552853,
+   "OR_hi": 0.8318724904369962,
+   "p_OR": 0.005235800074284401
+  },
+  "map_std_24h": {
+   "ten": "SD MAP",
+   "so_khuyet": 15,
+   "pct_khuyet_MIMIC": 0.0,
+   "pct_khuyet_eICU": 1.7878426698450536,
+   "su_kien_o_nhom_khuyet": 0,
+   "ty_le_y_khuyet": 0.0,
+   "ty_le_y_co_do": 0.11599099099099099,
+   "p_fisher_y_theo_khuyet": 0.39969963162225575,
+   "p_fisher_khuyet_theo_nguon": 0.6171444618502597,
+   "LR_eICU_khuyet_theo_bien_quan_sat": 3.4999704025509004,
+   "df_LR": 2,
+   "p_eICU_khuyet_theo_bien_quan_sat": 0.17377651510219672,
+   "OR_y_theo_khuyet_hc_nguon": NaN,
+   "OR_lo": NaN,
+   "OR_hi": NaN,
+   "p_OR": NaN
+  },
+  "hr_std_24h": {
+   "ten": "SD nhịp tim",
+   "so_khuyet": 17,
+   "pct_khuyet_MIMIC": 0.0,
+   "pct_khuyet_eICU": 2.026221692491061,
+   "su_kien_o_nhom_khuyet": 0,
+   "ty_le_y_khuyet": 0.0,
+   "ty_le_y_co_do": 0.1162528216704289,
+   "p_fisher_y_theo_khuyet": 0.24347833919939382,
+   "p_fisher_khuyet_theo_nguon": 0.6255126339263766,
+   "LR_eICU_khuyet_theo_bien_quan_sat": 16.376457232725755,
+   "df_LR": 2,
+   "p_eICU_khuyet_theo_bien_quan_sat": 0.00027790572614762456,
+   "OR_y_theo_khuyet_hc_nguon": NaN,
+   "OR_lo": NaN,
+   "OR_hi": NaN,
+   "p_OR": NaN
+  },
+  "map_change_second_vs_first": {
+   "ten": "ΔMAP",
+   "so_khuyet": 18,
+   "pct_khuyet_MIMIC": 0.0,
+   "pct_khuyet_eICU": 2.1454112038140645,
+   "su_kien_o_nhom_khuyet": 0,
+   "ty_le_y_khuyet": 0.0,
+   "ty_le_y_co_do": 0.11638418079096045,
+   "p_fisher_y_theo_khuyet": 0.24999703450378097,
+   "p_fisher_khuyet_theo_nguon": 0.6316786720877268,
+   "LR_eICU_khuyet_theo_bien_quan_sat": 4.991522936228677,
+   "df_LR": 2,
+   "p_eICU_khuyet_theo_bien_quan_sat": 0.08243365688550545,
+   "OR_y_theo_khuyet_hc_nguon": NaN,
+   "OR_lo": NaN,
+   "OR_hi": NaN,
+   "p_OR": NaN
+  }
+ },
+ "bien_quan_sat_day_du": [
+  "age_per10",
+  "vasopressor_recorded_first24h"
+ ],
+ "gia_dinh": {
+  "box_tidwell": {
+   "age_per10": {
+    "ten": "Tuổi",
+    "beta_xlnx": -0.5995454991728596,
+    "se": 0.47792526486652287,
+    "p": 0.20966925308055395,
+    "dich_ve_duong": false,
+    "p_Holm": 1.0
+   },
+   "map_mmhg_median_first24h": {
+    "ten": "MAP",
+    "beta_xlnx": 0.007553652872775765,
+    "se": 0.0708684963700341,
+    "p": 0.9151167168445484,
+    "dich_ve_duong": false,
+    "p_Holm": 1.0
+   },
+   "heart_rate_bpm_median_first24h": {
+    "ten": "Nhịp tim",
+    "beta_xlnx": 0.053062149427737,
+    "se": 0.04080200861548979,
+    "p": 0.19343689898941663,
+    "dich_ve_duong": false,
+    "p_Holm": 1.0
+   },
+   "bun_mg_dl_median_first24h": {
+    "ten": "BUN",
+    "beta_xlnx": -0.043756757364631034,
+    "se": 0.035535048242890485,
+    "p": 0.218184880080858,
+    "dich_ve_duong": false,
+    "p_Holm": 1.0
+   },
+   "lactate_mmol_l_median_first24h": {
+    "ten": "Lactate",
+    "beta_xlnx": -0.39411333270281595,
+    "se": 0.6924010616513582,
+    "p": 0.5692217452345392,
+    "dich_ve_duong": false,
+    "p_Holm": 1.0
+   },
+   "map_std_24h": {
+    "ten": "SD MAP",
+    "beta_xlnx": -0.03339307039665435,
+    "se": 0.07004678118231722,
+    "p": 0.6335577687826142,
+    "dich_ve_duong": false,
+    "p_Holm": 1.0
+   },
+   "hr_std_24h": {
+    "ten": "SD nhịp tim",
+    "beta_xlnx": 0.05395993943652936,
+    "se": 0.08364119040947902,
+    "p": 0.5188390839539143,
+    "dich_ve_duong": true,
+    "p_Holm": 1.0
+   },
+   "map_change_second_vs_first": {
+    "ten": "ΔMAP",
+    "beta_xlnx": -0.043086541541571856,
+    "se": 0.05171085380668825,
+    "p": 0.40472040399692766,
+    "dich_ve_duong": true,
+    "p_Holm": 1.0
+   }
+  },
+  "vif": {
+   "age_per10": {
+    "ten": "Tuổi",
+    "VIF_trung_binh": 1.1699543431597286,
+    "VIF_max_qua_20_bo": 1.183346654420011
+   },
+   "map_mmhg_median_first24h": {
+    "ten": "MAP",
+    "VIF_trung_binh": 1.1528299360273147,
+    "VIF_max_qua_20_bo": 1.16460171500185
+   },
+   "heart_rate_bpm_median_first24h": {
+    "ten": "Nhịp tim",
+    "VIF_trung_binh": 1.0893825539565387,
+    "VIF_max_qua_20_bo": 1.0952212995557071
+   },
+   "bun_mg_dl_median_first24h": {
+    "ten": "BUN",
+    "VIF_trung_binh": 1.1349557874460172,
+    "VIF_max_qua_20_bo": 1.149735011938606
+   },
+   "lactate_mmol_l_median_first24h": {
+    "ten": "Lactate",
+    "VIF_trung_binh": 1.011719451539618,
+    "VIF_max_qua_20_bo": 1.0265060289935306
+   },
+   "vasopressor_recorded_first24h": {
+    "ten": "Thuốc vận mạch",
+    "VIF_trung_binh": 1.0892436123245184,
+    "VIF_max_qua_20_bo": 1.0945193648373566
+   },
+   "map_std_24h": {
+    "ten": "SD MAP",
+    "VIF_trung_binh": 1.118346139036138,
+    "VIF_max_qua_20_bo": 1.1273948057480225
+   },
+   "hr_std_24h": {
+    "ten": "SD nhịp tim",
+    "VIF_trung_binh": 1.0817617028497561,
+    "VIF_max_qua_20_bo": 1.0900620340329137
+   },
+   "map_change_second_vs_first": {
+    "ten": "ΔMAP",
+    "VIF_trung_binh": 1.0339572420944212,
+    "VIF_max_qua_20_bo": 1.0445547791479002
+   },
+   "nguon_eICU": {
+    "ten": "Nguồn eICU",
+    "VIF_trung_binh": 1.0601816465711265,
+    "VIF_max_qua_20_bo": 1.063291063494673
+   }
+  },
+  "cook": {
+   "nguong_4_n": 0.004429678848283499,
+   "so_diem_vuot_4_n": 81,
+   "su_kien_vuot_4_n": 80,
+   "so_diem_vuot_0.5": 0,
+   "so_diem_bo": 9,
+   "su_kien_trong_diem_bo": 9,
+   "cook_max": 0.06529654835389925
+  },
+  "hosmer_lemeshow": {
+   "chi2_trung_vi": 3.5323445974862686,
+   "df": 8,
+   "p_trung_vi": 0.8966527164495854,
+   "p_min": 0.5886362430803367,
+   "p_max": 0.9855547264469082
+  },
+  "or_bo_anh_huong": {
+   "age_per10": {
+    "ten": "Tuổi",
+    "OR_day_du": 1.2763169447964022,
+    "lo_day_du": 1.1004756362413253,
+    "hi_day_du": 1.4802553458959082,
+    "p_day_du": 0.0012556764230451428,
+    "OR_bo_anh_huong": 1.346513230475022,
+    "lo_bo_anh_huong": 1.1482688794209328,
+    "hi_bo_anh_huong": 1.5789837313701454,
+    "p_bo_anh_huong": 0.0002507748005672882
+   },
+   "map_mmhg_median_first24h": {
+    "ten": "MAP",
+    "OR_day_du": 0.936537776877927,
+    "lo_day_du": 0.7915179119050264,
+    "hi_day_du": 1.1081278064932696,
+    "p_day_du": 0.4449562026597117,
+    "OR_bo_anh_huong": 0.8459267103227691,
+    "lo_bo_anh_huong": 0.7018472573328988,
+    "hi_bo_anh_huong": 1.0195836654784904,
+    "p_bo_anh_huong": 0.07901776104091054
+   },
+   "heart_rate_bpm_median_first24h": {
+    "ten": "Nhịp tim",
+    "OR_day_du": 1.1218870669360892,
+    "lo_day_du": 0.9887386100532302,
+    "hi_day_du": 1.2729659569890783,
+    "p_day_du": 0.07437500957347377,
+    "OR_bo_anh_huong": 1.1387823443351803,
+    "lo_bo_anh_huong": 0.9964847225753465,
+    "hi_bo_anh_huong": 1.3014000098445795,
+    "p_bo_anh_huong": 0.05635352944408617
+   },
+   "bun_mg_dl_median_first24h": {
+    "ten": "BUN",
+    "OR_day_du": 1.0603558786105622,
+    "lo_day_du": 0.9454468553444247,
+    "hi_day_du": 1.1892308731561403,
+    "p_day_du": 0.3166241136195109,
+    "OR_bo_anh_huong": 1.0023488107331027,
+    "lo_bo_anh_huong": 0.8790248937028902,
+    "hi_bo_anh_huong": 1.1429746137743109,
+    "p_bo_anh_huong": 0.9720603854787137
+   },
+   "lactate_mmol_l_median_first24h": {
+    "ten": "Lactate",
+    "OR_day_du": 0.9518599262443238,
+    "lo_day_du": 0.7633764463843358,
+    "hi_day_du": 1.1868814180490035,
+    "p_day_du": 0.6612242861260234,
+    "OR_bo_anh_huong": 0.936037195364741,
+    "lo_bo_anh_huong": 0.7358241354560816,
+    "hi_bo_anh_huong": 1.1907269534767593,
+    "p_bo_anh_huong": 0.5903508564205997
+   },
+   "vasopressor_recorded_first24h": {
+    "ten": "Thuốc vận mạch",
+    "OR_day_du": 1.3830777642603593,
+    "lo_day_du": 0.7552600528459442,
+    "hi_day_du": 2.5327754258725808,
+    "p_day_du": 0.29341769258102823,
+    "OR_bo_anh_huong": 1.1875942365028815,
+    "lo_bo_anh_huong": 0.6201575005483211,
+    "hi_bo_anh_huong": 2.2742288359454728,
+    "p_bo_anh_huong": 0.6039949436504606
+   },
+   "map_std_24h": {
+    "ten": "SD MAP",
+    "OR_day_du": 1.2214900778285613,
+    "lo_day_du": 0.9865589898651131,
+    "hi_day_du": 1.5123657333836906,
+    "p_day_du": 0.06638270969664979,
+    "OR_bo_anh_huong": 1.1026783719944464,
+    "lo_bo_anh_huong": 0.8639853307624915,
+    "hi_bo_anh_huong": 1.4073150883143546,
+    "p_bo_anh_huong": 0.43226041643773483
+   },
+   "hr_std_24h": {
+    "ten": "SD nhịp tim",
+    "OR_day_du": 0.9093933580370023,
+    "lo_day_du": 0.6975393478872333,
+    "hi_day_du": 1.1855908661592958,
+    "p_day_du": 0.4827441245739743,
+    "OR_bo_anh_huong": 0.8255285363214239,
+    "lo_bo_anh_huong": 0.6168323246119815,
+    "hi_bo_anh_huong": 1.1048340644431833,
+    "p_bo_anh_huong": 0.1972254699836754
+   },
+   "map_change_second_vs_first": {
+    "ten": "ΔMAP",
+    "OR_day_du": 0.7727401326538371,
+    "lo_day_du": 0.6248581512410578,
+    "hi_day_du": 0.9556205859328065,
+    "p_day_du": 0.017366402107855488,
+    "OR_bo_anh_huong": 0.7134528509049106,
+    "lo_bo_anh_huong": 0.5630188135580649,
+    "hi_bo_anh_huong": 0.9040816367175432,
+    "p_bo_anh_huong": 0.00519627676447845
+   },
+   "nguon_eICU": {
+    "ten": "Nguồn eICU",
+    "OR_day_du": 0.4608430762033605,
+    "lo_day_du": 0.23046083573633833,
+    "hi_day_du": 0.9215289886718461,
+    "p_day_du": 0.028441806525780818,
+    "OR_bo_anh_huong": 0.4732070419150576,
+    "lo_bo_anh_huong": 0.23021809513438493,
+    "hi_bo_anh_huong": 0.9726642225377099,
+    "p_bo_anh_huong": 0.04181093398520104
+   }
+  }
+ },
+ "co_mau": {
+  "riley": [
+   {
+    "kich_ban": "Khuyến nghị Riley: R²Nagelkerke = 0,15",
+    "P_tham_so": 9,
+    "phi": 0.11406423034330011,
+    "max_R2cs": 0.5082861047894278,
+    "R2cs_du_kien": 0.07624291571841417,
+    "R2_Nagelkerke_du_kien": 0.15,
+    "n_tieu_chi_1_shrinkage_0.9": 1017,
+    "n_tieu_chi_2_optimism_0.05": 336,
+    "n_tieu_chi_3_intercept_0.05": 156,
+    "n_can": 1017,
+    "su_kien_can": 117,
+    "EPP_can": 12.889258028792913,
+    "n_hien_co": 903,
+    "su_kien_hien_co": 103,
+    "du_co_mau": false
+   },
+   {
+    "kich_ban": "R²CS biểu kiến của mô hình 9 biến trên dữ liệu",
+    "P_tham_so": 9,
+    "phi": 0.11406423034330011,
+    "max_R2cs": 0.5082861047894278,
+    "R2cs_du_kien": 0.03290847137709396,
+    "R2_Nagelkerke_du_kien": 0.06474399175387108,
+    "n_tieu_chi_1_shrinkage_0.9": 2417,
+    "n_tieu_chi_2_optimism_0.05": 344,
+    "n_tieu_chi_3_intercept_0.05": 156,
+    "n_can": 2417,
+    "su_kien_can": 276,
+    "EPP_can": 30.63258274886182,
+    "n_hien_co": 903,
+    "su_kien_hien_co": 103,
+    "du_co_mau": false
+   }
+  ],
+  "R2cs_bieu_kien": 0.03290847137709396,
+  "max_R2cs": 0.5082861047894278,
+  "phi": 0.11406423034330011,
+  "OR_phat_hien": {
+   "MIMIC|age_per10": {
+    "OR": 1.6979989213152298,
+    "OR_giam": 0.5889285248929509
+   },
+   "MIMIC|map_mmhg_median_first24h": {
+    "OR": 3.047557024460634,
+    "OR_giam": 0.3281316779222476
+   },
+   "MIMIC|heart_rate_bpm_median_first24h": {
+    "OR": 1.7506985124777803,
+    "OR_giam": 0.571200576725624
+   },
+   "MIMIC|bun_mg_dl_median_first24h": {
+    "OR": 1.7799270922038357,
+    "OR_giam": 0.5618207646706693
+   },
+   "MIMIC|lactate_mmol_l_median_first24h": {
+    "OR": 2.782265560502117,
+    "OR_giam": 0.35941932150413763
+   },
+   "MIMIC|vasopressor_recorded_first24h": {
+    "OR": 6.990466086118272,
+    "OR_giam": 0.14305197789111782
+   },
+   "MIMIC|map_std_24h": {
+    "OR": 4.1655033852514665,
+    "OR_giam": 0.2400670237217035
+   },
+   "MIMIC|hr_std_24h": {
+    "OR": 3.235030272074831,
+    "OR_giam": 0.3091161182113564
+   },
+   "MIMIC|map_change_second_vs_first": {
+    "OR": 3.0591967512928524,
+    "OR_giam": 0.3268831923207908
+   },
+   "eICU|age_per10": {
+    "OR": 1.2167993785059068,
+    "OR_giam": 0.8218281646625163
+   },
+   "eICU|map_mmhg_median_first24h": {
+    "OR": 1.2736410780013938,
+    "OR_giam": 0.7851505555781906
+   },
+   "eICU|heart_rate_bpm_median_first24h": {
+    "OR": 1.2097499901412243,
+    "OR_giam": 0.826617076378948
+   },
+   "eICU|bun_mg_dl_median_first24h": {
+    "OR": 1.1965591995022284,
+    "OR_giam": 0.8357296491606955
+   },
+   "eICU|lactate_mmol_l_median_first24h": {
+    "OR": 1.2850753743342593,
+    "OR_giam": 0.7781644718840369
+   },
+   "eICU|vasopressor_recorded_first24h": {
+    "OR": 2.9799706098655636,
+    "OR_giam": 0.3355737793820434
+   },
+   "eICU|map_std_24h": {
+    "OR": 1.4123703799325034,
+    "OR_giam": 0.7080295751088957
+   },
+   "eICU|hr_std_24h": {
+    "OR": 1.4930952391425676,
+    "OR_giam": 0.6697496407357545
+   },
+   "eICU|map_change_second_vs_first": {
+    "OR": 1.3835742151821782,
+    "OR_giam": 0.7227657100189077
+   },
+   "Gộp|age_per10": {
+    "OR": 1.201628732507405,
+    "OR_giam": 0.8322038021788377
+   },
+   "Gộp|map_mmhg_median_first24h": {
+    "OR": 1.2601177770701937,
+    "OR_giam": 0.7935766149772331
+   },
+   "Gộp|heart_rate_bpm_median_first24h": {
+    "OR": 1.196277475366508,
+    "OR_giam": 0.8359264640451634
+   },
+   "Gộp|bun_mg_dl_median_first24h": {
+    "OR": 1.185125349796461,
+    "OR_giam": 0.8437925998053664
+   },
+   "Gộp|lactate_mmol_l_median_first24h": {
+    "OR": 1.278682229188844,
+    "OR_giam": 0.7820551323641751
+   },
+   "Gộp|vasopressor_recorded_first24h": {
+    "OR": 2.6178243835049138,
+    "OR_giam": 0.38199659469178554
+   },
+   "Gộp|map_std_24h": {
+    "OR": 1.390376009815253,
+    "OR_giam": 0.7192299010775334
+   },
+   "Gộp|hr_std_24h": {
+    "OR": 1.456472927776899,
+    "OR_giam": 0.6865901733761431
+   },
+   "Gộp|map_change_second_vs_first": {
+    "OR": 1.3608530774062382,
+    "OR_giam": 0.7348331841274021
+   }
+  }
+ },
+ "cong_bang": [
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Giới",
+   "muc": "Nam",
+   "n": 491.0,
+   "su_kien": 51.0,
+   "ty_le_mac": 0.10386965376782077,
+   "auroc": 0.635650623885918,
+   "recall": 0.6078431372549019,
+   "fpr": 0.3795454545454545,
+   "precision": 0.15656565656565657,
+   "du_doan_tb": 0.10410317099352145,
+   "O_tren_E": 0.9977568673127621,
+   "brier": 0.0918667231602164,
+   "auroc_lo": 0.5559203636742074,
+   "auroc_hi": 0.7085482257381973,
+   "recall_lo": 0.46938775510204084,
+   "recall_hi": 0.7461309523809523,
+   "fpr_lo": 0.33184779307552137,
+   "fpr_hi": 0.4247333075035516,
+   "precision_lo": 0.10549361390284757,
+   "precision_hi": 0.21397424641498386,
+   "O_tren_E_lo": 0.757406259442955,
+   "O_tren_E_hi": 1.2658994133024462
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Giới",
+   "muc": "Nữ",
+   "n": 348.0,
+   "su_kien": 39.0,
+   "ty_le_mac": 0.11206896551724138,
+   "auroc": 0.5896606090780848,
+   "recall": 0.6153846153846154,
+   "fpr": 0.459546925566343,
+   "precision": 0.14457831325301204,
+   "du_doan_tb": 0.11217166117084879,
+   "O_tren_E": 0.9990844777322947,
+   "brier": 0.09944261901753275,
+   "auroc_lo": 0.49171501931328654,
+   "auroc_hi": 0.6837983647408377,
+   "recall_lo": 0.4599864864864865,
+   "recall_hi": 0.7727639296187683,
+   "fpr_lo": 0.39998376623376625,
+   "fpr_hi": 0.515830440996325,
+   "precision_lo": 0.09200964066608239,
+   "precision_hi": 0.19895223773251816,
+   "O_tren_E_lo": 0.7109852611196738,
+   "O_tren_E_hi": 1.2897397598834017
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Giới",
+   "muc": "Chênh AUROC: Nam − còn lại",
+   "n": NaN,
+   "su_kien": NaN,
+   "ty_le_mac": NaN,
+   "auroc": 0.04599001480783316,
+   "recall": NaN,
+   "fpr": NaN,
+   "precision": NaN,
+   "du_doan_tb": NaN,
+   "O_tren_E": NaN,
+   "brier": NaN,
+   "auroc_lo": -0.08874099688465652,
+   "auroc_hi": 0.1622115727838753,
+   "recall_lo": NaN,
+   "recall_hi": NaN,
+   "fpr_lo": NaN,
+   "fpr_hi": NaN,
+   "precision_lo": NaN,
+   "precision_hi": NaN,
+   "O_tren_E_lo": NaN,
+   "O_tren_E_hi": NaN
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Nhóm tuổi",
+   "muc": "<65",
+   "n": 372.0,
+   "su_kien": 27.0,
+   "ty_le_mac": 0.07258064516129033,
+   "auroc": 0.5801395598497048,
+   "recall": 0.18518518518518517,
+   "fpr": 0.11014492753623188,
+   "precision": 0.11627906976744186,
+   "du_doan_tb": 0.07320442772046057,
+   "O_tren_E": 0.9914788957636248,
+   "brier": 0.06810785054142848,
+   "auroc_lo": 0.4762754758884991,
+   "auroc_hi": 0.6881645777326342,
+   "recall_lo": 0.045454545454545456,
+   "recall_hi": 0.3336206896551721,
+   "fpr_lo": 0.07735858280972341,
+   "fpr_hi": 0.14577411321671527,
+   "precision_lo": 0.025609756097560978,
+   "precision_hi": 0.23255813953488372,
+   "O_tren_E_lo": 0.6460439756700964,
+   "O_tren_E_hi": 1.3375926545902614
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Nhóm tuổi",
+   "muc": "≥65",
+   "n": 467.0,
+   "su_kien": 63.0,
+   "ty_le_mac": 0.1349036402569593,
+   "auroc": 0.5769291214835769,
+   "recall": 0.7936507936507936,
+   "fpr": 0.6707920792079208,
+   "precision": 0.1557632398753894,
+   "du_doan_tb": 0.13472879643097022,
+   "O_tren_E": 1.0012977465146338,
+   "brier": 0.11643784173095555,
+   "auroc_lo": 0.4979516546814197,
+   "auroc_hi": 0.6518943156209851,
+   "recall_lo": 0.6911697860962567,
+   "recall_hi": 0.8983474576271187,
+   "fpr_lo": 0.6259271771310639,
+   "fpr_hi": 0.714634297645706,
+   "precision_lo": 0.11799861973775018,
+   "precision_hi": 0.19627317297380112,
+   "O_tren_E_lo": 0.784893524858827,
+   "O_tren_E_hi": 1.2255333337758914
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Nhóm tuổi",
+   "muc": "Chênh AUROC: <65 − còn lại",
+   "n": NaN,
+   "su_kien": NaN,
+   "ty_le_mac": NaN,
+   "auroc": 0.003210438366127888,
+   "recall": NaN,
+   "fpr": NaN,
+   "precision": NaN,
+   "du_doan_tb": NaN,
+   "O_tren_E": NaN,
+   "brier": NaN,
+   "auroc_lo": -0.12102325528598472,
+   "auroc_hi": 0.13177497531504692,
+   "recall_lo": NaN,
+   "recall_hi": NaN,
+   "fpr_lo": NaN,
+   "fpr_hi": NaN,
+   "precision_lo": NaN,
+   "precision_hi": NaN,
+   "O_tren_E_lo": NaN,
+   "O_tren_E_hi": NaN
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Dân tộc",
+   "muc": "Da trắng",
+   "n": 668.0,
+   "su_kien": 66.0,
+   "ty_le_mac": 0.09880239520958084,
+   "auroc": 0.6155995167623074,
+   "recall": 0.6212121212121212,
+   "fpr": 0.43853820598006643,
+   "precision": 0.13442622950819672,
+   "du_doan_tb": 0.11055913432517304,
+   "O_tren_E": 0.893661078414257,
+   "brier": 0.08844332892239723,
+   "auroc_lo": 0.5489526349550198,
+   "auroc_hi": 0.6826350257107795,
+   "recall_lo": 0.5,
+   "recall_hi": 0.741405433646813,
+   "fpr_lo": 0.39999184339314847,
+   "fpr_hi": 0.4754353645747088,
+   "precision_lo": 0.09698457223001403,
+   "precision_hi": 0.17229729729729729,
+   "O_tren_E_lo": 0.6945287876386235,
+   "O_tren_E_hi": 1.0934375945042927
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Dân tộc",
+   "muc": "Khác/không rõ",
+   "n": 99.0,
+   "su_kien": 13.0,
+   "ty_le_mac": 0.13131313131313133,
+   "auroc": 0.7101967799642218,
+   "recall": 0.6153846153846154,
+   "fpr": 0.26744186046511625,
+   "precision": 0.25806451612903225,
+   "du_doan_tb": 0.09242269950698921,
+   "O_tren_E": 1.4207887457691184,
+   "brier": 0.11139302364891174,
+   "auroc_lo": 0.5123584494773519,
+   "auroc_hi": 0.8595982492814215,
+   "recall_lo": 0.3333333333333333,
+   "recall_hi": 0.8571428571428571,
+   "fpr_lo": 0.1724137931034483,
+   "fpr_hi": 0.35802469135802467,
+   "precision_lo": 0.11764705882352941,
+   "precision_hi": 0.40625,
+   "O_tren_E_lo": 0.7905750967215048,
+   "O_tren_E_hi": 2.1398681761012837
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Dân tộc",
+   "muc": "Người Mỹ gốc Phi",
+   "n": 72.0,
+   "su_kien": 11.0,
+   "ty_le_mac": 0.1527777777777778,
+   "auroc": 0.5663189269746647,
+   "recall": 0.5454545454545454,
+   "fpr": 0.36065573770491804,
+   "precision": 0.21428571428571427,
+   "du_doan_tb": 0.0992645286787068,
+   "O_tren_E": 1.539097397744962,
+   "brier": 0.1333963809495004,
+   "auroc_lo": 0.3676027431862386,
+   "auroc_hi": 0.7651633522727272,
+   "recall_lo": 0.25,
+   "recall_hi": 0.8464285714285712,
+   "fpr_lo": 0.2413793103448276,
+   "fpr_hi": 0.4849999999999999,
+   "precision_lo": 0.07142857142857142,
+   "precision_hi": 0.375,
+   "O_tren_E_lo": 0.8047439189038129,
+   "O_tren_E_hi": 2.429248659937562
+  },
+  {
+   "tap": "eICU, CV 5×10, M2",
+   "phan_nhom": "Dân tộc",
+   "muc": "Chênh AUROC: Da trắng − còn lại",
+   "n": NaN,
+   "su_kien": NaN,
+   "ty_le_mac": NaN,
+   "auroc": -0.024990052398690232,
+   "recall": NaN,
+   "fpr": NaN,
+   "precision": NaN,
+   "du_doan_tb": NaN,
+   "O_tren_E": NaN,
+   "brier": NaN,
+   "auroc_lo": -0.17264093373754053,
+   "auroc_hi": 0.12666691892833115,
+   "recall_lo": NaN,
+   "recall_hi": NaN,
+   "fpr_lo": NaN,
+   "fpr_hi": NaN,
+   "precision_lo": NaN,
+   "precision_hi": NaN,
+   "O_tren_E_lo": NaN,
+   "O_tren_E_hi": NaN
+  },
+  {
+   "tap": "Gộp, CV 5×10, M2",
+   "phan_nhom": "Nguồn",
+   "muc": "MIMIC",
+   "n": 64.0,
+   "su_kien": 13.0,
+   "ty_le_mac": 0.203125,
+   "auroc": 0.6395173453996983,
+   "recall": 0.6923076923076923,
+   "fpr": 0.47058823529411764,
+   "precision": 0.2727272727272727,
+   "du_doan_tb": 0.11833598757301222,
+   "O_tren_E": 1.7165107941037272,
+   "brier": 0.16403151755435733,
+   "auroc_lo": 0.4666629464285714,
+   "auroc_hi": 0.8041318354264783,
+   "recall_lo": 0.42857142857142855,
+   "recall_hi": 0.9285714285714286,
+   "fpr_lo": 0.3333333333333333,
+   "fpr_hi": 0.6078431372549019,
+   "precision_lo": 0.125,
+   "precision_hi": 0.4250892857142856,
+   "O_tren_E_lo": 0.9962467841877635,
+   "O_tren_E_hi": 2.5582789286286736
+  },
+  {
+   "tap": "Gộp, CV 5×10, M2",
+   "phan_nhom": "Nguồn",
+   "muc": "eICU",
+   "n": 839.0,
+   "su_kien": 90.0,
+   "ty_le_mac": 0.10727056019070322,
+   "auroc": 0.6137219997033081,
+   "recall": 0.5555555555555556,
+   "fpr": 0.40053404539385845,
+   "precision": 0.14285714285714285,
+   "du_doan_tb": 0.11372662836725207,
+   "O_tren_E": 0.9432316927949312,
+   "brier": 0.09511230442311855,
+   "auroc_lo": 0.5553517354232776,
+   "auroc_hi": 0.672987029703222,
+   "recall_lo": 0.45454545454545453,
+   "recall_hi": 0.6580098684210526,
+   "fpr_lo": 0.3698125802957402,
+   "fpr_hi": 0.4379213563046334,
+   "precision_lo": 0.10863006342920428,
+   "precision_hi": 0.17598572674136984,
+   "O_tren_E_lo": 0.7620011822149544,
+   "O_tren_E_hi": 1.1208985650162837
+  },
+  {
+   "tap": "Gộp, CV 5×10, M2",
+   "phan_nhom": "Nguồn",
+   "muc": "Chênh AUROC: MIMIC − còn lại",
+   "n": NaN,
+   "su_kien": NaN,
+   "ty_le_mac": NaN,
+   "auroc": 0.025795345696390193,
+   "recall": NaN,
+   "fpr": NaN,
+   "precision": NaN,
+   "du_doan_tb": NaN,
+   "O_tren_E": NaN,
+   "brier": NaN,
+   "auroc_lo": -0.16365450262843026,
+   "auroc_hi": 0.1833097292944031,
+   "recall_lo": NaN,
+   "recall_hi": NaN,
+   "fpr_lo": NaN,
+   "fpr_hi": NaN,
+   "precision_lo": NaN,
+   "precision_hi": NaN,
+   "O_tren_E_lo": NaN,
+   "O_tren_E_hi": NaN
+  }
+ ],
+ "cong_bang_kiem_tra": {
+  "eicu_TP": 55,
+  "gop_auroc_tai_lap": 0.6168325242718445
+ }
+}

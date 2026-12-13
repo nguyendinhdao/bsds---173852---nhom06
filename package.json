@@ -1,0 +1,6 @@
+{
+  "name": "aki-icu-nhom6-bai-bao",
+  "private": true,
+  "description": "Dựng bài báo .docx (notebooks/src/tao_bai_bao.js)",
+  "dependencies": { "docx": "9.8.1" }
+}

@@ -1,0 +1,75 @@
+{
+ "sha256_khop_PhysioNet": {
+  "diagnosis.csv.gz": true,
+  "hospital.csv.gz": true,
+  "infusiondrug.csv.gz": true,
+  "lab.csv.gz": true,
+  "pastHistory.csv.gz": true,
+  "patient.csv.gz": true,
+  "treatment.csv.gz": true,
+  "vitalAperiodic.csv.gz": true,
+  "vitalPeriodic.csv.gz": true
+ },
+ "so_dong_bang_goc": {
+  "patient": 2520,
+  "lab": 434660,
+  "vitalPeriodic": 1634960,
+  "vitalAperiodic": 274088,
+  "infusiondrug": 38256,
+  "treatment": 38290,
+  "diagnosis": 24978,
+  "pastHistory": 12109,
+  "hospital": 186
+ },
+ "goc": {
+  "luot_ICU": 2520,
+  "benh_nhan": 1841,
+  "lan_nhap_vien": 2174,
+  "benh_vien": 186,
+  "luot_ICU_dau_tien": 1841
+ },
+ "loc": {
+  "sau_tuoi_18": 1834,
+  "sau_ICU_24h": 1232,
+  "tang_som_truoc_24h": 182,
+  "thieu_SCr_24_72h": 211,
+  "phan_tich": 839
+ },
+ "lam_sach": {
+  "xet_nghiem_3_chi_so": 31231,
+  "xet_nghiem_loai_ngoai_nguong": 70,
+  "scr_trong_cua_so": 5610,
+  "scr_tu_luot_ICU_khac_cung_lan_nhap_vien": 54,
+  "sinh_hieu_0_24h_goc": 439141,
+  "sinh_hieu_loai_ngoai_nguong": 285
+ },
+ "phan_tich": {
+  "n": 839,
+  "su_kien": 90,
+  "khong_su_kien": 749,
+  "ty_le": 0.10727056019070322,
+  "benh_vien": 181,
+  "thieu": {
+   "age_per10": 0,
+   "map_mmhg_median_first24h": 14,
+   "heart_rate_bpm_median_first24h": 17,
+   "bun_mg_dl_median_first24h": 64,
+   "lactate_mmol_l_median_first24h": 623,
+   "vasopressor_recorded_first24h": 0,
+   "map_std_24h": 15,
+   "hr_std_24h": 17,
+   "map_change_second_vs_first": 18
+  },
+  "rrt_24_72h": 2,
+  "rrt_24_72h_ma_y0": 1,
+  "esrd": 11,
+  "esrd_y1": 5
+ },
+ "ban_ghi_trung_vi": {
+  "sinh_hieu_0_24h": 70.0,
+  "MAP_0_24h": 46.0,
+  "nhip_tim_0_24h": 24.0,
+  "xet_nghiem_0_24h": 18.0,
+  "SCr_tong_7d_truoc_den_72h": 4.0
+ }
+}

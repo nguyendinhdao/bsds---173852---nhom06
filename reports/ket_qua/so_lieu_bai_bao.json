@@ -1,0 +1,731 @@
+{
+ "nM": 64,
+ "eM": 13,
+ "prevM": "20.3%",
+ "ratioM": "3.9",
+ "nE": 839,
+ "eE": 90,
+ "prevE": "10.7%",
+ "ratioE": "8.3",
+ "nG": 903,
+ "eG": 103,
+ "prevG": "11.4%",
+ "ratioG": "7.8",
+ "M_n_icu_stays": 140,
+ "M_n_patients": 100,
+ "M_n_adult_icu24h_stays": 117,
+ "M_n_screened_first_icu": 85,
+ "M_n_early_scr_signal": 19,
+ "M_n_missing_followup": 2,
+ "M_n_hadm_rounded_rows": 2366,
+ "E_goc_luot_ICU": 2520,
+ "E_goc_benh_nhan": 1841,
+ "E_goc_lan_nhap_vien": 2174,
+ "E_goc_benh_vien": 186,
+ "E_goc_luot_ICU_dau_tien": 1841,
+ "E_loc_sau_tuoi_18": 1834,
+ "E_loc_sau_ICU_24h": 1232,
+ "E_loc_tang_som_truoc_24h": 182,
+ "E_loc_thieu_SCr_24_72h": 211,
+ "E_loc_phan_tich": 839,
+ "E_lam_sach_xet_nghiem_3_chi_so": 31231,
+ "E_lam_sach_xet_nghiem_loai_ngoai_nguong": 70,
+ "E_lam_sach_scr_trong_cua_so": 5610,
+ "E_lam_sach_scr_tu_luot_ICU_khac_cung_lan_nhap_vien": 54,
+ "E_lam_sach_sinh_hieu_0_24h_goc": 439141,
+ "E_lam_sach_sinh_hieu_loai_ngoai_nguong": 285,
+ "E_benh_vien_phan_tich": 181,
+ "E_lactate_thieu": "74%",
+ "E_vital_tb": "70",
+ "T1": [
+  {
+   "ten": "Tuổi (năm)",
+   "lop0": "67.0 [53.0–78.0]",
+   "lop1": "72.0 [63.0–79.5]",
+   "thieu": "0.0",
+   "p": "<0.001"
+  },
+  {
+   "ten": "Nam, n (%)",
+   "lop0": "468 (58.5%)",
+   "lop1": "60 (58.3%)",
+   "thieu": "0.0",
+   "p": "1.000"
+  },
+  {
+   "ten": "MAP trung vị (mmHg)",
+   "lop0": "78.5 [72.0–89.0]",
+   "lop1": "79.0 [69.9–86.5]",
+   "thieu": "1.6",
+   "p": "0.224"
+  },
+  {
+   "ten": "Nhịp tim trung vị (lần/phút)",
+   "lop0": "83.0 [73.0–96.9]",
+   "lop1": "84.5 [73.8–99.8]",
+   "thieu": "1.9",
+   "p": "0.413"
+  },
+  {
+   "ten": "BUN (mg/dL)",
+   "lop0": "17.0 [12.0–28.0]",
+   "lop1": "21.5 [14.9–33.6]",
+   "thieu": "7.1",
+   "p": "0.003"
+  },
+  {
+   "ten": "Lactate (mmol/L)",
+   "lop0": "1.6 [1.1–2.4]",
+   "lop1": "1.7 [1.2–2.2]",
+   "thieu": "71.8",
+   "p": "0.934"
+  },
+  {
+   "ten": "Thuốc vận mạch 0–24h, n (%)",
+   "lop0": "85 (10.6%)",
+   "lop1": "18 (17.5%)",
+   "thieu": "0.0",
+   "p": "0.058"
+  },
+  {
+   "ten": "SD MAP 24h (mmHg)",
+   "lop0": "10.0 [7.7–13.4]",
+   "lop1": "11.2 [8.5–13.9]",
+   "thieu": "1.7",
+   "p": "0.034"
+  },
+  {
+   "ten": "SD nhịp tim 24h (lần/phút)",
+   "lop0": "6.4 [4.6–9.2]",
+   "lop1": "6.7 [4.8–9.5]",
+   "thieu": "1.9",
+   "p": "0.703"
+  },
+  {
+   "ten": "ΔMAP 12h sau − 12h đầu (mmHg)",
+   "lop0": "1.0 [-4.5–6.5]",
+   "lop1": "-1.0 [-5.8–2.2]",
+   "thieu": "2.0",
+   "p": "0.006"
+  }
+ ],
+ "T1_lactate_thieu": "72%",
+ "EC": {
+  "P0": {
+   "auroc": "0.498",
+   "lo": "0.50",
+   "hi": "0.50",
+   "auprc": "0.108",
+   "brier": "0.0958",
+   "sb": "0.0%",
+   "slope": "–",
+   "cint": "–",
+   "lan_lap": "–"
+  },
+  "M0": {
+   "auroc": "0.596",
+   "lo": "0.54",
+   "hi": "0.66",
+   "auprc": "0.137",
+   "brier": "0.0952",
+   "sb": "0.6%",
+   "slope": "0.72",
+   "cint": "-0.003",
+   "lan_lap": "70%"
+  },
+  "M1": {
+   "auroc": "0.598",
+   "lo": "0.54",
+   "hi": "0.66",
+   "auprc": "0.140",
+   "brier": "0.0950",
+   "sb": "0.8%",
+   "slope": "0.75",
+   "cint": "-0.003",
+   "lan_lap": "90%"
+  },
+  "M2": {
+   "auroc": "0.615",
+   "lo": "0.56",
+   "hi": "0.68",
+   "auprc": "0.150",
+   "brier": "0.0950",
+   "sb": "0.8%",
+   "slope": "0.70",
+   "cint": "-0.002",
+   "lan_lap": "90%"
+  },
+  "M3": {
+   "auroc": "0.615",
+   "lo": "0.56",
+   "hi": "0.68",
+   "auprc": "0.154",
+   "brier": "0.0948",
+   "sb": "1.0%",
+   "slope": "0.73",
+   "cint": "-0.002",
+   "lan_lap": "90%"
+  }
+ },
+ "dAUC_lo": "-0.008",
+ "dAUC_hi": "+0.051",
+ "M2_P_hon_P0": "72%",
+ "dBrier_lo": "-0.0014",
+ "dBrier_hi": "+0.0033",
+ "CM": {
+  "M0": {
+   "TP": 51,
+   "FN": 39,
+   "FP": 331,
+   "TN": 418,
+   "acc": "56%",
+   "prec": "13%",
+   "rec": "57%",
+   "spec": "56%",
+   "npv": "91%",
+   "f1": "0.22",
+   "rec_ci": "46–66%"
+  },
+  "M1": {
+   "TP": 51,
+   "FN": 39,
+   "FP": 333,
+   "TN": 416,
+   "acc": "56%",
+   "prec": "13%",
+   "rec": "57%",
+   "spec": "56%",
+   "npv": "91%",
+   "f1": "0.22",
+   "rec_ci": "46–66%"
+  },
+  "M2": {
+   "TP": 55,
+   "FN": 35,
+   "FP": 309,
+   "TN": 440,
+   "acc": "59%",
+   "prec": "15%",
+   "rec": "61%",
+   "spec": "59%",
+   "npv": "93%",
+   "f1": "0.24",
+   "rec_ci": "51–71%"
+  },
+  "M3": {
+   "TP": 54,
+   "FN": 36,
+   "FP": 310,
+   "TN": 439,
+   "acc": "59%",
+   "prec": "15%",
+   "rec": "60%",
+   "spec": "59%",
+   "npv": "92%",
+   "f1": "0.24",
+   "rec_ci": "50–70%"
+  },
+  "Luôn đoán 0": {
+   "TP": 0,
+   "FN": 90,
+   "FP": 0,
+   "TN": 749,
+   "acc": "89%",
+   "prec": "–",
+   "rec": "0%",
+   "spec": "100%",
+   "npv": "89%",
+   "f1": "0.00",
+   "rec_ci": "0–4%"
+  },
+  "M2_05": {
+   "TP": 0,
+   "FN": 90,
+   "FP": 0,
+   "TN": 749,
+   "acc": "89%",
+   "prec": "–",
+   "rec": "0%",
+   "spec": "100%",
+   "npv": "89%",
+   "f1": "0.00",
+   "rec_ci": "0–4%"
+  },
+  "MIMIC_M2": {
+   "TP": 7,
+   "FN": 6,
+   "FP": 20,
+   "TN": 31,
+   "acc": "59%",
+   "prec": "26%",
+   "rec": "54%",
+   "spec": "61%",
+   "npv": "84%",
+   "f1": "0.35",
+   "rec_ci": "29–77%"
+  },
+  "MIMIC_0": {
+   "TP": 0,
+   "FN": 13,
+   "FP": 0,
+   "TN": 51,
+   "acc": "80%",
+   "prec": "–",
+   "rec": "0%",
+   "spec": "100%",
+   "npv": "80%",
+   "f1": "0.00",
+   "rec_ci": "0–23%"
+  }
+ },
+ "IMB": [
+  {
+   "cl": "Không xử lý, ngưỡng 0.5",
+   "rec": "0%",
+   "prec": "–",
+   "f1": "0.00",
+   "auroc": "0.615",
+   "brier": "0.0950",
+   "xs": "0.11"
+  },
+  {
+   "cl": "Dời ngưỡng = tỷ lệ mắc fold train (nhóm chọn)",
+   "rec": "61%",
+   "prec": "15%",
+   "f1": "0.24",
+   "auroc": "0.615",
+   "brier": "0.0950",
+   "xs": "0.11"
+  },
+  {
+   "cl": "Trọng số lớp 'balanced', ngưỡng 0.5",
+   "rec": "61%",
+   "prec": "16%",
+   "f1": "0.25",
+   "auroc": "0.619",
+   "brier": "0.2346",
+   "xs": "0.47"
+  }
+ ],
+ "GP": {
+  "Gộp|P0": {
+   "auroc": "0.477",
+   "auprc": "0.115",
+   "brier": "0.1011"
+  },
+  "Gộp|M0": {
+   "auroc": "0.597",
+   "auprc": "0.148",
+   "brier": "0.1003"
+  },
+  "Gộp|M2": {
+   "auroc": "0.617",
+   "auprc": "0.162",
+   "brier": "0.1000"
+  },
+  "MIMIC|P0": {
+   "auroc": "0.338",
+   "auprc": "0.162",
+   "brier": "0.1698"
+  },
+  "MIMIC|M0": {
+   "auroc": "0.578",
+   "auprc": "0.234",
+   "brier": "0.1688"
+  },
+  "MIMIC|M2": {
+   "auroc": "0.640",
+   "auprc": "0.319",
+   "brier": "0.1640"
+  },
+  "eICU|P0": {
+   "auroc": "0.498",
+   "auprc": "0.116",
+   "brier": "0.0958"
+  },
+  "eICU|M0": {
+   "auroc": "0.596",
+   "auprc": "0.144",
+   "brier": "0.0951"
+  },
+  "eICU|M2": {
+   "auroc": "0.614",
+   "auprc": "0.152",
+   "brier": "0.0951"
+  }
+ },
+ "NG": {
+  "eICU → MIMIC|P0": {
+   "auroc": "0.500",
+   "auprc": "0.203",
+   "brier": "0.1711",
+   "mp": "0.11"
+  },
+  "eICU → MIMIC|M0": {
+   "auroc": "0.575",
+   "auprc": "0.228",
+   "brier": "0.1714",
+   "mp": "0.11",
+   "lo": "0.42",
+   "hi": "0.71",
+   "cint": "0.77",
+   "slope": "0.52",
+   "b_upd": "0.1639"
+  },
+  "eICU → MIMIC|M2": {
+   "auroc": "0.618",
+   "auprc": "0.337",
+   "brier": "0.1664",
+   "mp": "0.11",
+   "lo": "0.45",
+   "hi": "0.79",
+   "cint": "0.78",
+   "slope": "0.89",
+   "b_upd": "0.1569"
+  },
+  "MIMIC → eICU|P0": {
+   "auroc": "0.500",
+   "auprc": "0.107",
+   "brier": "0.1050",
+   "mp": "0.20"
+  },
+  "MIMIC → eICU|M0": {
+   "auroc": "0.542",
+   "auprc": "0.149",
+   "brier": "0.1022",
+   "mp": "0.18",
+   "lo": "0.48",
+   "hi": "0.61",
+   "cint": "-0.61",
+   "slope": "0.41",
+   "b_upd": "0.0958"
+  },
+  "MIMIC → eICU|M2": {
+   "auroc": "0.586",
+   "auprc": "0.138",
+   "brier": "0.1273",
+   "mp": "0.23",
+   "lo": "0.53",
+   "hi": "0.64",
+   "cint": "-1.03",
+   "slope": "0.28",
+   "b_upd": "0.1032"
+  }
+ },
+ "MIMIC_M2_auroc": "0.603",
+ "seed_M2": "0.58 [0.48–0.67]",
+ "seed_M2_hon_P0": "53%",
+ "solver_truoc_mp": "0.29",
+ "solver_sau_mp": "0.20",
+ "solver_truoc_sb": "-2.6%",
+ "solver_sau_sb": "+2.7%",
+ "LC": {
+  "671": {
+   "auroc": "0.62",
+   "lo": "0.54",
+   "hi": "0.67",
+   "ev": "72"
+  },
+  "64": {
+   "auroc": "0.56",
+   "lo": "0.47",
+   "hi": "0.66",
+   "ev": "7"
+  },
+  "128": {
+   "auroc": "0.57",
+   "lo": "0.50",
+   "hi": "0.64",
+   "ev": "14"
+  },
+  "256": {
+   "auroc": "0.59",
+   "lo": "0.52",
+   "hi": "0.66",
+   "ev": "27"
+  },
+  "512": {
+   "auroc": "0.61",
+   "lo": "0.54",
+   "hi": "0.68",
+   "ev": "55"
+  }
+ },
+ "DN": {
+  "Chính|P0": {
+   "n": 839,
+   "ev": 90,
+   "auroc": "0.498",
+   "brier": "0.0958"
+  },
+  "Chính|M0": {
+   "n": 839,
+   "ev": 90,
+   "auroc": "0.596",
+   "brier": "0.0952"
+  },
+  "Chính|M2": {
+   "n": 839,
+   "ev": 90,
+   "auroc": "0.615",
+   "brier": "0.0950"
+  },
+  "Loại ESRD/lọc máu mạn|P0": {
+   "n": 828,
+   "ev": 85,
+   "auroc": "0.492",
+   "brier": "0.0921"
+  },
+  "Loại ESRD/lọc máu mạn|M0": {
+   "n": 828,
+   "ev": 85,
+   "auroc": "0.602",
+   "brier": "0.0914"
+  },
+  "Loại ESRD/lọc máu mạn|M2": {
+   "n": 828,
+   "ev": 85,
+   "auroc": "0.624",
+   "brier": "0.0912"
+  },
+  "Tính RRT 24–72h là sự kiện|P0": {
+   "n": 839,
+   "ev": 91,
+   "auroc": "0.471",
+   "brier": "0.0967"
+  },
+  "Tính RRT 24–72h là sự kiện|M0": {
+   "n": 839,
+   "ev": 91,
+   "auroc": "0.592",
+   "brier": "0.0964"
+  },
+  "Tính RRT 24–72h là sự kiện|M2": {
+   "n": 839,
+   "ev": 91,
+   "auroc": "0.614",
+   "brier": "0.0963"
+  }
+ },
+ "AOR": {
+  "age_per10": {
+   "ten": "Tuổi",
+   "dv": "mỗi 10 năm",
+   "or": "1.28",
+   "lo": "1.10",
+   "hi": "1.48",
+   "p": "0.001"
+  },
+  "map_mmhg_median_first24h": {
+   "ten": "MAP",
+   "dv": "mỗi 10 mmHg",
+   "or": "0.94",
+   "lo": "0.79",
+   "hi": "1.11",
+   "p": "0.445"
+  },
+  "heart_rate_bpm_median_first24h": {
+   "ten": "Nhịp tim",
+   "dv": "mỗi 10 lần/phút",
+   "or": "1.12",
+   "lo": "0.99",
+   "hi": "1.27",
+   "p": "0.074"
+  },
+  "bun_mg_dl_median_first24h": {
+   "ten": "BUN",
+   "dv": "mỗi 10 mg/dL",
+   "or": "1.06",
+   "lo": "0.95",
+   "hi": "1.19",
+   "p": "0.317"
+  },
+  "lactate_mmol_l_median_first24h": {
+   "ten": "Lactate",
+   "dv": "mỗi 1 mmol/L",
+   "or": "0.95",
+   "lo": "0.76",
+   "hi": "1.19",
+   "p": "0.661"
+  },
+  "vasopressor_recorded_first24h": {
+   "ten": "Thuốc vận mạch",
+   "dv": "có so với không",
+   "or": "1.38",
+   "lo": "0.76",
+   "hi": "2.53",
+   "p": "0.293"
+  },
+  "map_std_24h": {
+   "ten": "Dao động MAP (SD)",
+   "dv": "mỗi 5 mmHg",
+   "or": "1.22",
+   "lo": "0.99",
+   "hi": "1.51",
+   "p": "0.066"
+  },
+  "hr_std_24h": {
+   "ten": "Dao động nhịp tim (SD)",
+   "dv": "mỗi 5 lần/phút",
+   "or": "0.91",
+   "lo": "0.70",
+   "hi": "1.19",
+   "p": "0.483"
+  },
+  "map_change_second_vs_first": {
+   "ten": "ΔMAP 12h sau − 12h đầu",
+   "dv": "mỗi 10 mmHg",
+   "or": "0.77",
+   "lo": "0.62",
+   "hi": "0.96",
+   "p": "0.017"
+  },
+  "nguon_eICU": {
+   "ten": "Nguồn eICU (so với MIMIC)",
+   "dv": "",
+   "or": "0.46",
+   "lo": "0.23",
+   "hi": "0.92",
+   "p": "0.028"
+  }
+ },
+ "EPV": "10.3",
+ "EPV_k": 10,
+ "BS_little": {
+  "d2": "181.0",
+  "df": 64,
+  "p": "<0.001"
+ },
+ "BS_lact": {
+  "or": "0.54",
+  "lo": "0.35",
+  "hi": "0.83",
+  "p": "0.005"
+ },
+ "BS_bt_pmin": "0.19",
+ "BS_vif_max": "1.18",
+ "BS_cook": {
+  "max": "0.065",
+  "n_drop": 9
+ },
+ "BS_hl_p": "0.90",
+ "BS_or_drop": {
+  "age_per10": {
+   "or": "1.35",
+   "lo": "1.15",
+   "hi": "1.58"
+  },
+  "map_change_second_vs_first": {
+   "or": "0.71",
+   "lo": "0.56",
+   "hi": "0.90"
+  }
+ },
+ "BS_riley": {
+  "n": 1017,
+  "ev": 117
+ },
+ "BS_det": {
+  "age_gop": "1.20",
+  "age_mimic": "1.70",
+  "vaso_gop": "2.62"
+ },
+ "BS_fair": {
+  "lt65": {
+   "rec": "0.19",
+   "rlo": "0.05",
+   "rhi": "0.33",
+   "auc": "0.580",
+   "fpr": "0.11",
+   "oe": "0.99"
+  },
+  "ge65": {
+   "rec": "0.79",
+   "rlo": "0.69",
+   "rhi": "0.90",
+   "auc": "0.577",
+   "fpr": "0.67",
+   "oe": "1.00"
+  },
+  "mimic": {
+   "rec": "0.69",
+   "rlo": "0.43",
+   "rhi": "0.93",
+   "auc": "0.640",
+   "fpr": "0.47",
+   "oe": "1.72"
+  }
+ },
+ "BS_fair_diff": {
+  "Giới": {
+   "d": "0.046",
+   "lo": "-0.089",
+   "hi": "0.162"
+  },
+  "Nhóm tuổi": {
+   "d": "0.003",
+   "lo": "-0.121",
+   "hi": "0.132"
+  },
+  "Dân tộc": {
+   "d": "-0.025",
+   "lo": "-0.173",
+   "hi": "0.127"
+  },
+  "Nguồn": {
+   "d": "0.026",
+   "lo": "-0.164",
+   "hi": "0.183"
+  }
+ },
+ "LIT": [
+  {
+   "nc": "Zimmerman và cs., 2019",
+   "dl": "MIMIC-III (ICU)",
+   "n": 23950,
+   "tl": "16,5%",
+   "bt": "X ngày 1 ICU → AKI ngày 2–3 (giống đề tài)",
+   "mh": "Logistic / RF / MLP",
+   "auc_lr": "0.78",
+   "auc": "0.80",
+   "kd": "CV 5-fold × 10 lần, MICE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6354330"
+  },
+  {
+   "nc": "Qian và cs., 2021",
+   "dl": "MIMIC-III (ICU)",
+   "n": 16013,
+   "tl": "24,5%",
+   "bt": "X 24h đầu → AKI trong 72h",
+   "mh": "LR, RF, SVM, XGBoost, LightGBM, CNN",
+   "auc_lr": "0.74",
+   "auc": "0.91",
+   "kd": "Chia 80/20 một lần, undersampling 1:1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7921629"
+  },
+  {
+   "nc": "Mohamadlou và cs., 2018",
+   "dl": "Stanford + BIDMC (nội trú, ICU)",
+   "n": 300000,
+   "tl": "–",
+   "bt": "Dự báo AKI trước 24h",
+   "mh": "Boosted trees (XGBoost)",
+   "auc_lr": "",
+   "auc": "0.80",
+   "kd": "CV 3-fold",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6080076"
+  },
+  {
+   "nc": "Koyner và cs., 2018",
+   "dl": "EHR ĐH Chicago (nội trú)",
+   "n": 121158,
+   "tl": "14,4%",
+   "bt": "AKI KDIGO giai đoạn 2 trong 24h",
+   "mh": "Gradient Boosting Machine",
+   "auc_lr": "",
+   "auc": "0.90",
+   "kd": "Chia phát triển/kiểm định nội bộ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29596073/"
+  }
+ ]
+}

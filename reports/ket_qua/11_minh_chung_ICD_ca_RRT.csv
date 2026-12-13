@@ -1,0 +1,4 @@
+﻿subject_id,stay_id,rrt,gio_bat_dau_RRT,nhan_SCr_goc,icd_code,icd_version,mo_ta,co_ma_ESRD_loc_mau_man
+10004235,34100191,Dialysis - CRRT,31.9,0,40390,9,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified",False
+10004235,34100191,Dialysis - CRRT,31.9,0,5845,9,Acute kidney failure with lesion of tubular necrosis,False
+10004235,34100191,Dialysis - CRRT,31.9,0,5859,9,"Chronic kidney disease, unspecified",False

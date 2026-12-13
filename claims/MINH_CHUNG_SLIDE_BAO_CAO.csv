@@ -1,0 +1,67 @@
+﻿slide,noi_dung,gia_tri_tren_slide,file_minh_chung,truong_du_lieu
+1,Nguồn và cỡ mẫu,903 bệnh nhân ICU từ hai cơ sở dữ liệu mở: MIMIC-IV Demo (Boston) + eICU-CRD Demo (nhiều bệnh viện Hoa Kỳ),reports/ket_qua/hai_nguon/02_mo_ta_hai_nguon.csv,n (Gộp)
+3,Lượt ICU gốc hai nguồn,2520 + 140,reports/ket_qua/eicu/tom_tat_eicu.json ; reports/ket_qua/01_tom_tat_lam_sach_cohort.csv (nguồn: mimic_demo_tien_xu_ly.zip › RUN_SUMMARY.json; data/raw/00_kiem_tra_chat_luong.json),goc.luot_ICU ; n_icu_stays
+3,Sau làm sạch,"903 BN, 103 ca lớp 1",reports/ket_qua/hai_nguon/02_mo_ta_hai_nguon.csv,"n, lop_1 (Gộp)"
+4,Phễu MIMIC-IV Demo v2.2 · 1 bệnh viện (Boston),"140 lượt ICU · 100 BN → 117 lượt ≥18 tuổi, ICU ≥24h → 85 BN (lượt ICU đầu) → 64 BN · 13 ca lớp 1",reports/ket_qua/01_tom_tat_lam_sach_cohort.csv (nguồn: mimic_demo_tien_xu_ly.zip › RUN_SUMMARY.json; data/raw/00_kiem_tra_chat_luong.json),loc / n_*
+4,Phễu eICU-CRD Demo v2.0.1 · 186 mã bệnh viện,"2 520 lượt ICU · 1 841 BN → 1 834 BN (lượt đầu, ≥18 tuổi) → 1 232 BN nằm ICU ≥24h → 839 BN · 90 ca lớp 1",reports/ket_qua/eicu/tom_tat_eicu.json,loc / n_*
+4,Loại ngoài ngưỡng eICU,"Loại 285 sinh hiệu, 70 xét nghiệm vô lý (eICU)",reports/ket_qua/eicu/tom_tat_eicu.json,lam_sach
+4,SCr từ lượt ICU khác,Gộp 54 giá trị SCr từ lượt ICU khác cùng lần nhập viện,reports/ket_qua/eicu/tom_tat_eicu.json,scr_tu_luot_ICU_khac_cung_lan_nhap_vien
+4,Khoá hadm_id làm tròn,2 366 dòng mã nhập viện bị làm tròn → khôi phục,reports/ket_qua/01_tom_tat_lam_sach_cohort.csv (nguồn: mimic_demo_tien_xu_ly.zip › RUN_SUMMARY.json; data/raw/00_kiem_tra_chat_luong.json),n_hadm_rounded_rows
+5,Tỷ lệ lớp gộp,"903 BN · lớp 0: 800 · lớp 1: 103 (11.4%) · trung vị [IQR] hoặc n (%), kiểm định Mann–Whitney / χ²",reports/ket_qua/hai_nguon/02_mo_ta_hai_nguon.csv,"lop_1, ty_le_lop_1 (Gộp)"
+5,Bảng 1 – Tuổi (năm),"67.0 [53.0–78.0] vs 72.0 [63.0–79.5], p=<0.001",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=age
+5,"Bảng 1 – Nam, n (%)","468 (58.5%) vs 60 (58.3%), p=1.000",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=sex
+5,Bảng 1 – MAP trung vị (mmHg),"78.5 [72.0–89.0] vs 79.0 [69.9–86.5], p=0.224",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=map_mmhg_median_first24h
+5,Bảng 1 – Nhịp tim trung vị (lần/phút),"83.0 [73.0–96.9] vs 84.5 [73.8–99.8], p=0.413",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=heart_rate_bpm_median_first24h
+5,Bảng 1 – BUN (mg/dL),"17.0 [12.0–28.0] vs 21.5 [14.9–33.6], p=0.003",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=bun_mg_dl_median_first24h
+5,Bảng 1 – Lactate (mmol/L),"1.6 [1.1–2.4] vs 1.7 [1.2–2.2], p=0.934",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=lactate_mmol_l_median_first24h
+5,"Bảng 1 – Thuốc vận mạch 0–24h, n (%)","85 (10.6%) vs 18 (17.5%), p=0.058",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=vasopressor_recorded_first24h
+5,Bảng 1 – SD MAP 24h (mmHg),"10.0 [7.7–13.4] vs 11.2 [8.5–13.9], p=0.034",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=map_std_24h
+5,Bảng 1 – SD nhịp tim 24h (lần/phút),"6.4 [4.6–9.2] vs 6.7 [4.8–9.5], p=0.703",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=hr_std_24h
+5,Bảng 1 – ΔMAP 12h sau − 12h đầu (mmHg),"1.0 [-4.5–6.5] vs -1.0 [-5.8–2.2], p=0.006",reports/ket_qua/hai_nguon/18_bang1_dac_diem_theo_lop.csv,bien=map_change_second_vs_first
+5,Tỷ số lớp eICU,8.3 : 1,reports/ket_qua/hai_nguon/02_mo_ta_hai_nguon.csv,ty_so_0_tren_1 (eICU)
+6,Tái tạo đặc trưng động MIMIC,Khớp,reports/ket_qua/19_tai_tao_dac_trung_dong.csv,so sánh *_tai_tao
+8,"Mất cân bằng – Không xử lý, ngưỡng 0.5","Recall 0%, XS TB 0.11",reports/ket_qua/hai_nguon/12_eicu_xu_ly_mat_can_bang.csv,"chien_luoc='Không xử lý, ngưỡng 0.5'"
+8,Mất cân bằng – Dời ngưỡng = tỷ lệ mắc fold train (nhóm chọn),"Recall 61%, XS TB 0.11",reports/ket_qua/hai_nguon/12_eicu_xu_ly_mat_can_bang.csv,chien_luoc='Dời ngưỡng = tỷ lệ mắc fold train (nhóm chọn)'
+8,"Mất cân bằng – Trọng số lớp 'balanced', ngưỡng 0.5","Recall 61%, XS TB 0.47",reports/ket_qua/hai_nguon/12_eicu_xu_ly_mat_can_bang.csv,"chien_luoc='Trọng số lớp 'balanced', ngưỡng 0.5'"
+8,Tỷ lệ thực eICU,0.11,reports/ket_qua/hai_nguon/02_mo_ta_hai_nguon.csv,ty_le_lop_1 (eICU)
+9,eICU P0,"AUROC 0.498, AUPRC 0.108",reports/ket_qua/hai_nguon/06_eicu_hieu_nang_P0_M0_M3.csv,model=P0
+9,eICU M0,"AUROC 0.596, AUPRC 0.137",reports/ket_qua/hai_nguon/06_eicu_hieu_nang_P0_M0_M3.csv,model=M0
+9,eICU M1,"AUROC 0.598, AUPRC 0.140",reports/ket_qua/hai_nguon/06_eicu_hieu_nang_P0_M0_M3.csv,model=M1
+9,eICU M2,"AUROC 0.615, AUPRC 0.150",reports/ket_qua/hai_nguon/06_eicu_hieu_nang_P0_M0_M3.csv,model=M2
+9,eICU M3,"AUROC 0.615, AUPRC 0.154",reports/ket_qua/hai_nguon/06_eicu_hieu_nang_P0_M0_M3.csv,model=M3
+9,ΔAUROC M2 vs M0,[-0.008; +0.051],reports/ket_qua/hai_nguon/07_eicu_bootstrap_KTC.csv,M2_dAUROC_vs_M0_lo/hi
+10,eICU M0,"Acc 56%, Prec 13%, Rec 57%, Spec 56%, F1 0.22",reports/ket_qua/hai_nguon/10_confusion_va_chi_so.csv,"tap=eICU (CV), model=M0"
+10,eICU M1,"Acc 56%, Prec 13%, Rec 57%, Spec 56%, F1 0.22",reports/ket_qua/hai_nguon/10_confusion_va_chi_so.csv,"tap=eICU (CV), model=M1"
+10,eICU M2,"Acc 59%, Prec 15%, Rec 61%, Spec 59%, F1 0.24",reports/ket_qua/hai_nguon/10_confusion_va_chi_so.csv,"tap=eICU (CV), model=M2"
+10,eICU M3,"Acc 59%, Prec 15%, Rec 60%, Spec 59%, F1 0.24",reports/ket_qua/hai_nguon/10_confusion_va_chi_so.csv,"tap=eICU (CV), model=M3"
+10,MIMIC ngoài M2,"TP 7, FN 6, FP 20, TN 31",reports/ket_qua/hai_nguon/10_confusion_va_chi_so.csv,"tap=MIMIC (ngoài), model=M2"
+10,Luôn đoán 0 eICU,Accuracy 89%,reports/ket_qua/hai_nguon/10_confusion_va_chi_so.csv,"tap=eICU (CV), model=Luôn đoán 0"
+11,Brier eICU P0,0.0958,reports/ket_qua/hai_nguon/06_eicu_hieu_nang_P0_M0_M3.csv,model=P0: brier
+11,Brier eICU M2,0.0950,reports/ket_qua/hai_nguon/06_eicu_hieu_nang_P0_M0_M3.csv,model=M2: brier
+11,Ngoài eICU→MIMIC M2,"AUROC 0.62 [0.45–0.79], XS TB 0.11",reports/ket_qua/hai_nguon/09_kiem_dinh_ngoai.csv,"eICU → MIMIC, M2"
+11,Ngoài MIMIC→eICU M2,AUROC 0.59 [0.53–0.64],reports/ket_qua/hai_nguon/09_kiem_dinh_ngoai.csv,"MIMIC → eICU, M2"
+11,Gộp M2,AUROC 0.617,reports/ket_qua/hai_nguon/08_gop_hai_nguon_hieu_nang.csv,"pham_vi=Gộp, model=M2"
+12,EPV,"903 BN gộp, 103 ca lớp 1 · 10 biến (~10 ca/biến) · nội suy đa lần m = 20, gộp theo quy tắc Rubin",reports/ket_qua/hai_nguon/so_lieu_hai_nguon.json,epv
+12,aOR Tuổi,"1.28 [1.10; 1.48], p=0.001",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=age_per10
+12,aOR MAP,"0.94 [0.79; 1.11], p=0.445",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=map_mmhg_median_first24h
+12,aOR Nhịp tim,"1.12 [0.99; 1.27], p=0.074",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=heart_rate_bpm_median_first24h
+12,aOR BUN,"1.06 [0.95; 1.19], p=0.317",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=bun_mg_dl_median_first24h
+12,aOR Lactate,"0.95 [0.76; 1.19], p=0.661",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=lactate_mmol_l_median_first24h
+12,aOR Thuốc vận mạch,"1.38 [0.76; 2.53], p=0.293",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=vasopressor_recorded_first24h
+12,aOR Dao động MAP (SD),"1.22 [0.99; 1.51], p=0.066",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=map_std_24h
+12,aOR Dao động nhịp tim (SD),"0.91 [0.70; 1.19], p=0.483",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=hr_std_24h
+12,aOR ΔMAP 12h sau − 12h đầu,"0.77 [0.62; 0.96], p=0.017",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=map_change_second_vs_first
+12,aOR Nguồn eICU (so với MIMIC),"0.46 [0.23; 0.92], p=0.028",reports/ket_qua/hai_nguon/15_yeu_to_nguy_co_da_bien_gop_MI20.csv,bien=nguon_eICU
+13,"Đối chiếu Zimmerman và cs., 2019","n=23950, AUROC 0.796",data/reference/nghien_cuu_doi_chieu.csv,https://pmc.ncbi.nlm.nih.gov/articles/PMC6354330
+13,"Đối chiếu Qian và cs., 2021","n=16013, AUROC 0.905",data/reference/nghien_cuu_doi_chieu.csv,https://pmc.ncbi.nlm.nih.gov/articles/PMC7921629
+13,"Đối chiếu Mohamadlou và cs., 2018","n=300000, AUROC 0.795",data/reference/nghien_cuu_doi_chieu.csv,https://pmc.ncbi.nlm.nih.gov/articles/PMC6080076
+13,"Đối chiếu Koyner và cs., 2018","n=121158, AUROC 0.9",data/reference/nghien_cuu_doi_chieu.csv,https://pubmed.ncbi.nlm.nih.gov/29596073/
+13,Đường cong học M2,"64:0.559, 128:0.571, 256:0.593, 512:0.612, 671:0.615",reports/ket_qua/hai_nguon/14_duong_cong_hoc_tom_tat.csv,"model=M2: n_train, auroc"
+14,Ưu/nhược,định tính,docs/05_STATISTICAL_ANALYSIS_PLAN.md,quy ước phân tích
+16,Little MCAR (gộp),"d²=181.0, df=64, p<0.001",reports/ket_qua/bo_sung/02_kiem_dinh_little_mcar.csv,"pham_vi=Gộp, 9 biến"
+16,Box–Tidwell p nhỏ nhất,0.19,reports/ket_qua/bo_sung/04_box_tidwell.csv,min(p)
+16,VIF lớn nhất,1.18,reports/ket_qua/bo_sung/05_vif.csv,max(VIF_max_qua_20_bo)
+16,Hosmer–Lemeshow p,0.90,reports/ket_qua/bo_sung/so_lieu_bo_sung.json,gia_dinh.hosmer_lemeshow.p_trung_vi
+16,Riley n cần,1017 BN (117 ca),reports/ket_qua/bo_sung/08_co_mau_riley_2020.csv,"dòng 1: n_can, su_kien_can"
+16,"OR phát hiện được (tuổi, gộp)",1.20,reports/ket_qua/bo_sung/09_OR_phat_hien_duoc_alpha005_luc080.csv,"Gộp, age_per10"
+16,Recall <65 / ≥65,0.19 / 0.79,reports/ket_qua/bo_sung/10_cong_bang_phan_nhom.csv,Nhóm tuổi: recall

@@ -1,0 +1,3 @@
+﻿kich_ban,P_tham_so,phi,max_R2cs,R2cs_du_kien,R2_Nagelkerke_du_kien,n_tieu_chi_1_shrinkage_0.9,n_tieu_chi_2_optimism_0.05,n_tieu_chi_3_intercept_0.05,n_can,su_kien_can,EPP_can,n_hien_co,su_kien_hien_co,du_co_mau
+"Khuyến nghị Riley: R²Nagelkerke = 0,15",9,0.11406423034330011,0.5082861047894278,0.07624291571841417,0.15,1017,336,156,1017,117,12.889258028792913,903,103,False
+R²CS biểu kiến của mô hình 9 biến trên dữ liệu,9,0.11406423034330011,0.5082861047894278,0.03290847137709396,0.06474399175387108,2417,344,156,2417,276,30.63258274886182,903,103,False

@@ -1,0 +1,687 @@
+{
+ "lam_sach": {
+  "n_icu_stays": 140,
+  "n_patients": 100,
+  "n_adult_icu24h_stays": 117,
+  "n_screened_first_icu": 85,
+  "n_early_scr_signal": 19,
+  "n_missing_followup": 2,
+  "n_analysis": 64,
+  "n_events": 13,
+  "n_non_events": 51,
+  "prevalence": 0.203125,
+  "n_clean_lab": 13816,
+  "n_clean_vital": 86872,
+  "n_clean_urine": 7278,
+  "n_reject_lab": 11,
+  "n_reject_vital": 82,
+  "n_reject_urine": 63,
+  "n_icu_scr_crosschecked": 881,
+  "n_icu_scr_crosschecked_ok": 881,
+  "n_hadm_rounded_rows": 2366,
+  "n_hosp_scr_rows": 3003,
+  "n_preicu_scr_7d": 70,
+  "lactate_missing": 25,
+  "complete_case_n": 39,
+  "complete_case_events": 10
+ },
+ "tai_lap": {
+  "M0": true,
+  "M1": true,
+  "M2": true,
+  "M3": true,
+  "P0": true
+ },
+ "hieu_nang": {
+  "M0": {
+   "n": 64,
+   "events": 13,
+   "auroc": 0.526395173453997,
+   "auprc": 0.2328409623013839,
+   "brier": 0.17048696700305338,
+   "mean_pred": 0.20428969863020635,
+   "calibration_slope": -0.09010575579408622,
+   "calibration_slope_se": 0.6574151581035661,
+   "calibration_intercept": -0.007481432855892395,
+   "scaled_brier_vs_p0": -0.05100347450381104
+  },
+  "M1": {
+   "n": 64,
+   "events": 13,
+   "auroc": 0.4947209653092006,
+   "auprc": 0.22125791828544691,
+   "brier": 0.1691428994047245,
+   "mean_pred": 0.20349608843238814,
+   "calibration_slope": -0.33096568759303296,
+   "calibration_slope_se": 0.7667652019077471,
+   "calibration_intercept": -0.002354352942148391,
+   "scaled_brier_vs_p0": -0.042717681515386685
+  },
+  "M2": {
+   "n": 64,
+   "events": 13,
+   "auroc": 0.603318250377074,
+   "auprc": 0.32969113461984434,
+   "brier": 0.15779362492887256,
+   "mean_pred": 0.196842350463875,
+   "calibration_slope": 0.6051079519075078,
+   "calibration_slope_se": 0.429085501825271,
+   "calibration_intercept": 0.043115336382364505,
+   "scaled_brier_vs_p0": 0.027247355207943524
+  },
+  "M3": {
+   "n": 64,
+   "events": 13,
+   "auroc": 0.5882352941176471,
+   "auprc": 0.40489636972065274,
+   "brier": 0.1560598793659556,
+   "mean_pred": 0.1971516746890804,
+   "calibration_slope": 0.6371821769856884,
+   "calibration_slope_se": 0.4671733426357066,
+   "calibration_intercept": 0.04028537111526148,
+   "scaled_brier_vs_p0": 0.03793540158804387
+  },
+  "P0": {
+   "n": 64,
+   "events": 13,
+   "auroc": 0.46530920060331826,
+   "auprc": 0.19274765354009385,
+   "brier": 0.16221351416896307,
+   "mean_pred": 0.20283084163898119,
+   "calibration_slope": -4.3581294383571265,
+   "calibration_slope_se": 8.26913764824267,
+   "calibration_intercept": 0.001818686839033079,
+   "scaled_brier_vs_p0": 0.0
+  }
+ },
+ "truoc_sau": {
+  "Trước_M0": {
+   "auroc": 0.5294117647058824,
+   "brier": 0.17853092415117955,
+   "mean_pred": 0.29142635455002186,
+   "calibration_intercept": -0.4949980981399341,
+   "scaled_brier_vs_p0": -0.10059217362876516
+  },
+  "Trước_M2": {
+   "auroc": 0.6063348416289592,
+   "brier": 0.1664136813401149,
+   "mean_pred": 0.28580671919131456,
+   "calibration_intercept": -0.48901142698737354,
+   "scaled_brier_vs_p0": -0.0258928313875062
+  },
+  "Trước_P0": {
+   "auroc": 0.46530920060331826,
+   "brier": 0.16221351416896307,
+   "mean_pred": 0.20283084163898119,
+   "calibration_intercept": 0.001818686839033079,
+   "scaled_brier_vs_p0": 0.0
+  },
+  "Sau_M0": {
+   "auroc": 0.526395173453997,
+   "brier": 0.17048696700305338,
+   "mean_pred": 0.20428969863020635,
+   "calibration_intercept": -0.007481432855892395,
+   "scaled_brier_vs_p0": -0.05100347450381104
+  },
+  "Sau_M2": {
+   "auroc": 0.603318250377074,
+   "brier": 0.15779362492887256,
+   "mean_pred": 0.196842350463875,
+   "calibration_intercept": 0.043115336382364505,
+   "scaled_brier_vs_p0": 0.027247355207943524
+  },
+  "Sau_P0": {
+   "auroc": 0.46530920060331826,
+   "brier": 0.16221351416896307,
+   "mean_pred": 0.20283084163898119,
+   "calibration_intercept": 0.001818686839033079,
+   "scaled_brier_vs_p0": 0.0
+  }
+ },
+ "confusion": {
+  "M0|Ngưỡng = tỷ lệ mắc fold train (~0,20)": {
+   "TP": 7,
+   "FN": 6,
+   "FP": 21,
+   "TN": 30,
+   "sensitivity": 0.5384615384615384,
+   "sensitivity_lo": 0.29143795558562896,
+   "sensitivity_hi": 0.7679393232503864,
+   "specificity": 0.5882352941176471,
+   "specificity_lo": 0.4516533710143533,
+   "specificity_hi": 0.7124560488222058,
+   "PPV": 0.25,
+   "PPV_lo": 0.12676494850621306,
+   "PPV_hi": 0.4335567047135223,
+   "NPV": 0.8333333333333334,
+   "NPV_lo": 0.6810920555117621,
+   "NPV_hi": 0.9212955245089851,
+   "accuracy": 0.578125,
+   "accuracy_lo": 0.45610031445865895,
+   "accuracy_hi": 0.6913021760670425,
+   "balanced_accuracy": 0.5633484162895928,
+   "F1": 0.3414634146341463,
+   "youden_J": 0.12669683257918551
+  },
+  "M0|Ngưỡng mặc định 0,5": {
+   "TP": 0,
+   "FN": 13,
+   "FP": 1,
+   "TN": 50,
+   "sensitivity": 0.0,
+   "sensitivity_lo": 0,
+   "sensitivity_hi": 0.22809537513180025,
+   "specificity": 0.9803921568627451,
+   "specificity_lo": 0.8969543117128449,
+   "specificity_hi": 0.9965303073973102,
+   "PPV": 0.0,
+   "PPV_lo": 0,
+   "PPV_hi": 0.7934506882081973,
+   "NPV": 0.7936507936507936,
+   "NPV_lo": 0.6783018557093276,
+   "NPV_hi": 0.8752468043477254,
+   "accuracy": 0.78125,
+   "accuracy_lo": 0.6656721594362567,
+   "accuracy_hi": 0.8649768064562686,
+   "balanced_accuracy": 0.49019607843137253,
+   "F1": 0.0,
+   "youden_J": -0.019607843137254943
+  },
+  "M1|Ngưỡng = tỷ lệ mắc fold train (~0,20)": {
+   "TP": 8,
+   "FN": 5,
+   "FP": 23,
+   "TN": 28,
+   "sensitivity": 0.6153846153846154,
+   "sensitivity_lo": 0.3552289133643685,
+   "sensitivity_hi": 0.8229029231436777,
+   "specificity": 0.5490196078431373,
+   "specificity_lo": 0.41384708448630625,
+   "specificity_hi": 0.6773248154228932,
+   "PPV": 0.25806451612903225,
+   "PPV_lo": 0.13701705836780642,
+   "PPV_hi": 0.4324613595393014,
+   "NPV": 0.8484848484848485,
+   "NPV_lo": 0.6908012397478716,
+   "NPV_hi": 0.9334954276047027,
+   "accuracy": 0.5625,
+   "accuracy_lo": 0.44086208863767085,
+   "accuracy_hi": 0.6770599037828904,
+   "balanced_accuracy": 0.5822021116138764,
+   "F1": 0.36363636363636365,
+   "youden_J": 0.16440422322775272
+  },
+  "M1|Ngưỡng mặc định 0,5": {
+   "TP": 0,
+   "FN": 13,
+   "FP": 0,
+   "TN": 51,
+   "sensitivity": 0.0,
+   "sensitivity_lo": 0,
+   "sensitivity_hi": 0.22809537513180025,
+   "specificity": 1.0,
+   "specificity_lo": 0.9299533790738349,
+   "specificity_hi": 0.9999999999999999,
+   "PPV": null,
+   "PPV_lo": null,
+   "PPV_hi": null,
+   "NPV": 0.796875,
+   "NPV_lo": 0.6828636416947513,
+   "NPV_hi": 0.8772658223029142,
+   "accuracy": 0.796875,
+   "accuracy_lo": 0.6828636416947513,
+   "accuracy_hi": 0.8772658223029142,
+   "balanced_accuracy": 0.5,
+   "F1": 0.0,
+   "youden_J": 0.0
+  },
+  "M2|Ngưỡng = tỷ lệ mắc fold train (~0,20)": {
+   "TP": 6,
+   "FN": 7,
+   "FP": 18,
+   "TN": 33,
+   "sensitivity": 0.46153846153846156,
+   "sensitivity_lo": 0.23206067674961361,
+   "sensitivity_hi": 0.7085620444143711,
+   "specificity": 0.6470588235294118,
+   "specificity_lo": 0.5098605834569597,
+   "specificity_hi": 0.763655116270639,
+   "PPV": 0.25,
+   "PPV_lo": 0.11999366158732966,
+   "PPV_hi": 0.4489944416883343,
+   "NPV": 0.825,
+   "NPV_lo": 0.6805000953869541,
+   "NPV_hi": 0.9125458630150444,
+   "accuracy": 0.609375,
+   "accuracy_lo": 0.48691917784296235,
+   "accuracy_hi": 0.7194443088930197,
+   "balanced_accuracy": 0.5542986425339367,
+   "F1": 0.32432432432432434,
+   "youden_J": 0.10859728506787336
+  },
+  "M2|Ngưỡng mặc định 0,5": {
+   "TP": 1,
+   "FN": 12,
+   "FP": 1,
+   "TN": 50,
+   "sensitivity": 0.07692307692307693,
+   "sensitivity_lo": 0.013710421090225994,
+   "sensitivity_hi": 0.333139511713605,
+   "specificity": 0.9803921568627451,
+   "specificity_lo": 0.8969543117128449,
+   "specificity_hi": 0.9965303073973102,
+   "PPV": 0.5,
+   "PPV_lo": 0.09453120463920084,
+   "PPV_hi": 0.9054687953607992,
+   "NPV": 0.8064516129032258,
+   "NPV_lo": 0.691482037200523,
+   "NPV_hi": 0.8856619180770975,
+   "accuracy": 0.796875,
+   "accuracy_lo": 0.6828636416947513,
+   "accuracy_hi": 0.8772658223029142,
+   "balanced_accuracy": 0.528657616892911,
+   "F1": 0.13333333333333336,
+   "youden_J": 0.05731523378582204
+  },
+  "M3|Ngưỡng = tỷ lệ mắc fold train (~0,20)": {
+   "TP": 6,
+   "FN": 7,
+   "FP": 16,
+   "TN": 35,
+   "sensitivity": 0.46153846153846156,
+   "sensitivity_lo": 0.23206067674961361,
+   "sensitivity_hi": 0.7085620444143711,
+   "specificity": 0.6862745098039216,
+   "specificity_lo": 0.5497300035856311,
+   "specificity_hi": 0.7967232160693271,
+   "PPV": 0.2727272727272727,
+   "PPV_lo": 0.13150760211464035,
+   "PPV_hi": 0.48151734179678934,
+   "NPV": 0.8333333333333334,
+   "NPV_lo": 0.6939599712938105,
+   "NPV_hi": 0.9168408339882488,
+   "accuracy": 0.640625,
+   "accuracy_lo": 0.5182085051234868,
+   "accuracy_hi": 0.7471159778227758,
+   "balanced_accuracy": 0.5739064856711915,
+   "F1": 0.3428571428571428,
+   "youden_J": 0.14781297134238303
+  },
+  "M3|Ngưỡng mặc định 0,5": {
+   "TP": 1,
+   "FN": 12,
+   "FP": 0,
+   "TN": 51,
+   "sensitivity": 0.07692307692307693,
+   "sensitivity_lo": 0.013710421090225994,
+   "sensitivity_hi": 0.333139511713605,
+   "specificity": 1.0,
+   "specificity_lo": 0.9299533790738349,
+   "specificity_hi": 0.9999999999999999,
+   "PPV": 1.0,
+   "PPV_lo": 0.2065493117918027,
+   "PPV_hi": 1,
+   "NPV": 0.8095238095238095,
+   "NPV_lo": 0.6959321274999445,
+   "NPV_hi": 0.8875380817493815,
+   "accuracy": 0.8125,
+   "accuracy_lo": 0.7002563933674387,
+   "accuracy_hi": 0.8893535687353672,
+   "balanced_accuracy": 0.5384615384615384,
+   "F1": 0.14285714285714288,
+   "youden_J": 0.07692307692307687
+  },
+  "Luôn dự đoán âm|-": {
+   "TP": 0,
+   "FN": 13,
+   "FP": 0,
+   "TN": 51,
+   "sensitivity": 0.0,
+   "sensitivity_lo": 0,
+   "sensitivity_hi": 0.22809537513180025,
+   "specificity": 1.0,
+   "specificity_lo": 0.9299533790738349,
+   "specificity_hi": 0.9999999999999999,
+   "PPV": null,
+   "PPV_lo": null,
+   "PPV_hi": null,
+   "NPV": 0.796875,
+   "NPV_lo": 0.6828636416947513,
+   "NPV_hi": 0.8772658223029142,
+   "accuracy": 0.796875,
+   "accuracy_lo": 0.6828636416947513,
+   "accuracy_hi": 0.8772658223029142,
+   "balanced_accuracy": 0.5,
+   "F1": 0.0,
+   "youden_J": 0.0
+  }
+ },
+ "nguong_trung_binh": 0.20283084163898119,
+ "seed100": {
+  "M0": {
+   "brier_median": 0.169640967158443,
+   "brier_p05": 0.16212359631674653,
+   "brier_p95": 0.17971946728119434,
+   "ty_le_seed_tot_hon_P0": 0.06,
+   "auroc_median": 0.5015082956259427,
+   "auroc_p05": 0.37986425339366514,
+   "auroc_p95": 0.589894419306184,
+   "se_median": 0.46153846153846156,
+   "se_p05": 0.3076923076923077,
+   "se_p95": 0.5384615384615384,
+   "sp_median": 0.5882352941176471,
+   "sp_p05": 0.47058823529411764,
+   "sp_p95": 0.6666666666666666
+  },
+  "M2": {
+   "brier_median": 0.16125189947306934,
+   "brier_p05": 0.1495758249486989,
+   "brier_p95": 0.1726038322227721,
+   "ty_le_seed_tot_hon_P0": 0.53,
+   "auroc_median": 0.5776772247360482,
+   "auroc_p05": 0.48114630467571645,
+   "auroc_p95": 0.6682503770739066,
+   "se_median": 0.46153846153846156,
+   "se_p05": 0.38461538461538464,
+   "se_p95": 0.6153846153846154,
+   "sp_median": 0.6470588235294118,
+   "sp_p05": 0.5480392156862746,
+   "sp_p95": 0.7254901960784313
+  },
+  "P0": {
+   "brier_median": 0.1622162831014865,
+   "brier_p05": null,
+   "brier_p95": null,
+   "ty_le_seed_tot_hon_P0": null,
+   "auroc_median": null,
+   "auroc_p05": null,
+   "auroc_p95": null,
+   "se_median": null,
+   "se_p05": null,
+   "se_p95": null,
+   "sp_median": null,
+   "sp_p05": null,
+   "sp_p95": null
+  }
+ },
+ "rrt": {
+  "subjects_flipped": [
+   10004235
+  ],
+  "events_after": 14,
+  "icd": [
+   {
+    "subject_id": 10004235,
+    "stay_id": 34100191,
+    "rrt": "Dialysis - CRRT",
+    "gio_bat_dau_RRT": 31.9,
+    "nhan_SCr_goc": 0,
+    "icd_code": "40390",
+    "icd_version": "9",
+    "mo_ta": "Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified",
+    "co_ma_ESRD_loc_mau_man": false
+   },
+   {
+    "subject_id": 10004235,
+    "stay_id": 34100191,
+    "rrt": "Dialysis - CRRT",
+    "gio_bat_dau_RRT": 31.9,
+    "nhan_SCr_goc": 0,
+    "icd_code": "5845",
+    "icd_version": "9",
+    "mo_ta": "Acute kidney failure with lesion of tubular necrosis",
+    "co_ma_ESRD_loc_mau_man": false
+   },
+   {
+    "subject_id": 10004235,
+    "stay_id": 34100191,
+    "rrt": "Dialysis - CRRT",
+    "gio_bat_dau_RRT": 31.9,
+    "nhan_SCr_goc": 0,
+    "icd_code": "5859",
+    "icd_version": "9",
+    "mo_ta": "Chronic kidney disease, unspecified",
+    "co_ma_ESRD_loc_mau_man": false
+   }
+  ],
+  "metrics": {
+   "Chính_M0": {
+    "auroc": 0.526395173453997,
+    "brier": 0.17048696700305338
+   },
+   "Chính_M2": {
+    "auroc": 0.603318250377074,
+    "brier": 0.15779362492887256
+   },
+   "Chính_P0": {
+    "auroc": 0.46530920060331826,
+    "brier": 0.16221351416896307
+   },
+   "SCr h_M0": {
+    "auroc": 0.4357142857142857,
+    "brier": 0.1901260267063385
+   },
+   "SCr h_M2": {
+    "auroc": 0.5314285714285714,
+    "brier": 0.17737359357191532
+   },
+   "SCr h_P0": {
+    "auroc": 0.42857142857142855,
+    "brier": 0.1713460237055882
+   }
+  }
+ },
+ "esrd": {
+  "n": 62,
+  "events": 13,
+  "flags": [
+   {
+    "subject_id": "10018845",
+    "icd_code": "5855",
+    "mo_ta": "CKD giai đoạn 5 (ICD-9)",
+    "y": 0
+   },
+   {
+    "subject_id": "10021938",
+    "icd_code": "5856",
+    "mo_ta": "ESRD (ICD-9)",
+    "y": 0
+   }
+  ],
+  "metrics": {
+   "M0": {
+    "auroc": 0.4536891679748823,
+    "auprc": 0.19770955395570522,
+    "brier": 0.17785961393663052
+   },
+   "M2": {
+    "auroc": 0.5620094191522762,
+    "auprc": 0.3430060754022216,
+    "brier": 0.16393560450122055
+   },
+   "P0": {
+    "auroc": 0.4874411302982732,
+    "auprc": 0.21868859015261,
+    "brier": 0.16620041637963548
+   }
+  },
+  "khop_FINAL": true
+ },
+ "bootstrap": {
+  "M0": {
+   "dauroc_lo": 0.0,
+   "dauroc_hi": 0.0,
+   "dbrier_lo": -0.0242021673797685,
+   "dbrier_hi": 0.005777128765754844,
+   "p_tot_hon_P0": 0.134
+  },
+  "M1": {
+   "dauroc_lo": -0.1181543224577281,
+   "dauroc_hi": 0.06485356963298132,
+   "dbrier_lo": -0.020386580072110173,
+   "dbrier_hi": 0.005601557887537205,
+   "p_tot_hon_P0": 0.139
+  },
+  "M2": {
+   "dauroc_lo": -0.1323098420772461,
+   "dauroc_hi": 0.2666785714285713,
+   "dbrier_lo": -0.019977257233875494,
+   "dbrier_hi": 0.02878557239627708,
+   "p_tot_hon_P0": 0.602
+  },
+  "M3": {
+   "dauroc_lo": -0.1636979969183359,
+   "dauroc_hi": 0.29261833639705875,
+   "dbrier_lo": -0.018527963130094267,
+   "dbrier_hi": 0.03174604732555322,
+   "p_tot_hon_P0": 0.697
+  }
+ },
+ "bootstrap_khop_FINAL": true,
+ "aor": [
+  {
+   "bien": "Tuổi (mỗi 10 năm)",
+   "aOR": 1.1308434323293128,
+   "ci_lo": 0.7764521954116625,
+   "ci_hi": 1.6469872530456795,
+   "p": 0.521524732511519
+  },
+  {
+   "bien": "Thuốc vận mạch 0–24h",
+   "aOR": 2.103849402602549,
+   "ci_lo": 0.5907300367519852,
+   "ci_hi": 7.492732777171122,
+   "p": 0.2510951389570414
+  }
+ ],
+ "aor_khop_FINAL": true,
+ "du_lieu_goc": {
+  "hosp/patients": 100,
+  "hosp/admissions": 275,
+  "icu/icustays": 140,
+  "hosp/labevents": 107727,
+  "icu/chartevents": 668862,
+  "icu/inputevents": 20404,
+  "icu/outputevents": 9362,
+  "icu/procedureevents": 1468,
+  "hosp/diagnoses_icd": 4506
+ },
+ "ban_ghi": {
+  "sinh_hieu_0_24h": {
+   "median": 172.5,
+   "q1": 155.0,
+   "q3": 202.5,
+   "tong": 11875
+  },
+  "MAP_0_24h": {
+   "median": 27.0,
+   "q1": 24.0,
+   "q3": 33.0,
+   "tong": 1920
+  },
+  "nhip_tim_0_24h": {
+   "median": 26.0,
+   "q1": 25.0,
+   "q3": 31.0,
+   "tong": 1862
+  },
+  "xet_nghiem_0_24h": {
+   "median": 31.5,
+   "q1": 21.0,
+   "q3": 44.0,
+   "tong": 2195
+  },
+  "SCr_tong_7d_truoc_den_72h": {
+   "median": 5.0,
+   "q1": 4.75,
+   "q3": 7.0,
+   "tong": 388
+  }
+ },
+ "dac_trung_dong_khop": true,
+ "mat_can_bang": [
+  {
+   "model": "M0",
+   "chien_luoc": "Không xử lý, ngưỡng 0,5",
+   "recall": 0.0,
+   "specificity": 0.9803921568627451,
+   "precision": 0.0,
+   "F1": 0.0,
+   "auroc": 0.526395173453997,
+   "brier": 0.17048696700305338,
+   "xac_suat_TB": 0.20428969863020635
+  },
+  {
+   "model": "M0",
+   "chien_luoc": "Dời ngưỡng = tỷ lệ mắc fold train (nhóm chọn)",
+   "recall": 0.5384615384615384,
+   "specificity": 0.5882352941176471,
+   "precision": 0.25,
+   "F1": 0.3414634146341463,
+   "auroc": 0.526395173453997,
+   "brier": 0.17048696700305338,
+   "xac_suat_TB": 0.20428969863020635
+  },
+  {
+   "model": "M0",
+   "chien_luoc": "Trọng số lớp 'balanced', ngưỡng 0,5",
+   "recall": 0.5384615384615384,
+   "specificity": 0.6078431372549019,
+   "precision": 0.25925925925925924,
+   "F1": 0.35000000000000003,
+   "auroc": 0.5233785822021116,
+   "brier": 0.24732637510689862,
+   "xac_suat_TB": 0.4613126657373837
+  },
+  {
+   "model": "M2",
+   "chien_luoc": "Không xử lý, ngưỡng 0,5",
+   "recall": 0.07692307692307693,
+   "specificity": 0.9803921568627451,
+   "precision": 0.5,
+   "F1": 0.13333333333333336,
+   "auroc": 0.603318250377074,
+   "brier": 0.15779362492887256,
+   "xac_suat_TB": 0.196842350463875
+  },
+  {
+   "model": "M2",
+   "chien_luoc": "Dời ngưỡng = tỷ lệ mắc fold train (nhóm chọn)",
+   "recall": 0.46153846153846156,
+   "specificity": 0.6470588235294118,
+   "precision": 0.25,
+   "F1": 0.32432432432432434,
+   "auroc": 0.603318250377074,
+   "brier": 0.15779362492887256,
+   "xac_suat_TB": 0.196842350463875
+  },
+  {
+   "model": "M2",
+   "chien_luoc": "Trọng số lớp 'balanced', ngưỡng 0,5",
+   "recall": 0.46153846153846156,
+   "specificity": 0.7254901960784313,
+   "precision": 0.3,
+   "F1": 0.3636363636363637,
+   "auroc": 0.6048265460030167,
+   "brier": 0.2144162038820449,
+   "xac_suat_TB": 0.4151238749177536
+  }
+ ],
+ "vi_du_trich_xuat": {
+  "stay_id": 34629895,
+  "n_map": 39
+ },
+ "moi_truong": {
+  "python": "3.13.18",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "scipy": "1.17.0",
+  "statsmodels": "0.14.6",
+  "seed": 20261121,
+  "C": 0.25,
+  "solver": "lbfgs",
+  "cv": "RepeatedStratifiedKFold(3, 2)",
+  "n_seeds": 100
+ }
+}
