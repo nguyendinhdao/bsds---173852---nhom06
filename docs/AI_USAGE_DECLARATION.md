@@ -1,29 +1,23 @@
 # Khai báo sử dụng AI (AI Usage Declaration)
 
-Nhóm 6 khai báo trung thực việc dùng công cụ trí tuệ nhân tạo trong dự án, theo mục 4.1 của sổ tay học phần. Lịch sử prompt kèm lý do sử dụng được lưu trong [`prompts/`](../prompts/).
+Bản khai ghi lại các quyết định nghiên cứu của Nhóm 6, phần việc có hỗ trợ từ AI và các bước kiểm chứng. Các yêu cầu đã gửi cho công cụ được lưu trong [nhật ký prompt](../prompts/PROMPT_LOG.md).
 
-## 1. Công cụ đã dùng
+## 1. Công việc của nhóm và phần hỗ trợ theo giai đoạn
 
-| Công cụ | Nhà cung cấp | Hình thức | Giai đoạn |
-|---|---|---|---|
-| Claude (giao diện claude.ai, có công cụ chạy code, tìm kiếm web, PubMed, tạo tài liệu) | Anthropic | Hội thoại; AI viết và chạy code Python/Node.js trong môi trường riêng, trả file cho nhóm | Từ rà soát báo cáo tuần 8–12 đến đóng gói bản cuối kỳ |
-| *(nhóm bổ sung nếu đã dùng công cụ khác: ChatGPT, Gemini, Copilot, Elicit…)* | | | |
-
-## 2. Mục đích sử dụng
-
-Ghi theo mức độ đóng góp của AI, từ nhiều đến ít:
-
-| Hạng mục | AI đã làm | Con người làm / quyết định |
+| Giai đoạn | Công việc và quyết định của nhóm | Phần có hỗ trợ từ AI |
 |---|---|---|
-| **Mã nguồn phân tích** | Viết phần lớn mã trong `notebooks/src/`: dựng cohort eICU, pipeline CV và bootstrap, hồi quy đa biến với MI, 4 phân tích bổ sung, sinh hình, slide, bài báo; chạy code và báo kết quả | Đề tài, định nghĩa nhãn, chọn 9 đặc trưng, thiết kế mô hình P0, M0–M3 và seed có từ báo cáo tuần 8–12 của nhóm |
-| **Rà soát và sửa lỗi** | Rà soát báo cáo tuần 8–12; phát hiện lỗi solver liblinear, đề xuất dời ngưỡng thay cho cân bằng lại lớp; đề xuất bổ sung eICU-CRD Demo | Chấp nhận hoặc từ chối từng đề xuất |
-| **Viết văn bản** | Soạn bản nháp slide (15 trang), bài báo dạng IEEE, kịch bản thuyết trình, poster, bộ câu hỏi bảo vệ, các tài liệu `docs/01–08`, README | Biên tập, chỉnh văn phong, xác nhận nội dung |
-| **Tổng quan y văn** | Gợi ý tài liệu; chạy truy vấn PubMed; kiểm tra tự động sự tồn tại của 22 tài liệu tham khảo qua Crossref/doi.org; soạn ma trận bằng chứng | Đọc toàn văn và đối chiếu nội dung (cột "Nhóm đối chiếu toàn văn" trong docs/03) |
-| **Tổ chức repo** | Chuyển sang cấu trúc 7 thư mục, viết notebook 01–07, `run_all.py`, từ điển dữ liệu tự sinh, sổ đăng ký tuyên bố tự sinh | Đưa lên GitHub, tạo Issues/PR/Release (thao tác thật của nhóm) |
+| **Thiết kế nghiên cứu trên MIMIC, tuần 8–10** | Nhóm chọn câu hỏi dự báo tín hiệu tăng creatinine huyết thanh, lấy dữ liệu đầu vào trong 24 giờ đầu và xác định kết cục ở giờ 24–72. Bản phân tích của nhóm đã có tiêu chí loại trừ, 9 đặc trưng, các mô hình P0 và M0–M3, mức phạt L2 và seed. [Tiến độ phân tích](05_STATISTICAL_ANALYSIS_PLAN.md#0-lịch-sử-phiên-bản-của-sap-minh-bạch-về-thời-điểm) | Các quyết định này đã có trong báo cáo tuần 8–10. Nhóm gửi báo cáo tuần 8–12 cho Claude rà soát ở giai đoạn sau. [Nhật ký rà soát](../prompts/PROMPT_LOG.md#p01--rà-soát-báo-cáo-tuần-812-tóm-tắt-không-nguyên-văn) |
+| **Hoàn thiện phân tích MIMIC, tuần 11–12** | Nhóm gửi các bản đã sửa để rà lại và giữ bộ kết quả FINAL làm mốc đối chiếu. Mốc này gồm kết quả so sánh mô hình, độ nhạy theo seed và bootstrap. [Bảng FINAL](../data/reference/ban_FINAL_tuan12/) | Claude phát hiện vấn đề với solver `liblinear`, góp ý về ngưỡng phân loại và viết mã đối chiếu kết quả chạy lại với bản FINAL. [Bảng hiệu chỉnh](../claims/BANG_HIEU_CHINH.csv) · [Kết quả đối chiếu](../reports/ket_qua/05_doi_chieu_tai_lap_voi_FINAL.csv) |
+| **Mở rộng sang eICU ở giai đoạn cuối** | Nhóm yêu cầu bổ sung dữ liệu vì tập MIMIC nhỏ, cung cấp bộ eICU Demo và giữ nguyên định nghĩa nhãn, đặc trưng, mô hình và ngưỡng khi chuyển nguồn. [Nhật ký bổ sung dữ liệu](../prompts/PROMPT_LOG.md) · [Kế hoạch phân tích](05_STATISTICAL_ANALYSIS_PLAN.md) | Claude đề xuất eICU và viết, chạy phần lớn mã bổ sung trong `notebooks/src/`, gồm dựng đoàn hệ eICU, kiểm định chéo, bootstrap, hồi quy đa biến có nội suy nhiều lần và các bước xuất kết quả. Các kiểm tra dữ liệu khuyết, giả định, cỡ mẫu và công bằng được bổ sung sau khi đã có kết quả chính. |
+| **Báo cáo và tổng quan tài liệu** | Nhóm đặt yêu cầu về bố cục slide, luồng trình bày từ đầu vào đến kết quả, cách dùng bảng và hình, và minh chứng cho các con số. Phần duyệt bản thảo và đối chiếu toàn văn do thành viên xác nhận ở mục 3.2. [Yêu cầu trong nhật ký](../prompts/PROMPT_LOG.md#p05--yêu-cầu-bố-cục-slide) | Claude soạn bản nháp slide, bài báo, kịch bản, poster, câu hỏi bảo vệ, các tài liệu `docs/01–08` và README. Công cụ cũng gợi ý y văn, tra cứu PubMed, kiểm tra hồ sơ của 22 tài liệu tham khảo và soạn ma trận bằng chứng. |
+| **Đóng gói hồ sơ nộp** | Nhóm chỉ định kho GitHub, nhánh `main` và tài khoản dùng để nộp. | Claude hỗ trợ tổ chức kho, viết notebook, script chạy lại, từ điển dữ liệu và sổ đăng ký tuyên bố. Codex hỗ trợ rà soát tệp, thực hiện commit, push và phát hành theo yêu cầu của nhóm, rồi biên tập bản khai này. |
 
-**Thời điểm quan trọng cần nêu rõ:** dữ liệu **eICU-CRD Demo được bổ sung ở giai đoạn cuối** theo đề xuất của AI, sau các báo cáo tuần 8–12 vốn chỉ dùng MIMIC-IV Demo. Các phân tích dữ liệu khuyết, giả định, cỡ mẫu và công bằng cũng được thêm sau khi đã có kết quả chính (xem docs/05 mục 0).
+## 2. Công cụ đã dùng
 
-## 3. Phương pháp con người kiểm chứng (Human Verification)
+- **Claude (Anthropic)** được dùng từ lúc rà soát báo cáo tuần 8–12 đến khi đóng gói bản cuối kỳ. Công cụ hỗ trợ tra cứu, viết và chạy mã Python/Node.js trong môi trường riêng, và soạn tài liệu.
+- **Codex (OpenAI)** được dùng khi chuyển hồ sơ sang kho nộp, kiểm tra tệp và biên tập tài liệu trong kho.
+
+## 3. Kiểm tra tự động và xác nhận của thành viên
 
 ### 3.1. Kiểm chứng đã cài sẵn trong quy trình (tự động, chạy lại được)
 
@@ -38,7 +32,7 @@ Ghi theo mức độ đóng góp của AI, từ nhiều đến ít:
 
 ### 3.2. Kiểm chứng do thành viên thực hiện
 
-*Phần này nhóm tự điền và ký xác nhận; AI không điền thay.*
+Thành viên ghi người thực hiện, cách kiểm tra, ngày và kết quả cho từng mục. Các ô trống là những mục chưa có xác nhận trong hồ sơ.
 
 | Nội dung | Người kiểm chứng | Cách kiểm chứng | Ngày | Kết quả |
 |---|---|---|---|---|
@@ -49,7 +43,7 @@ Ghi theo mức độ đóng góp của AI, từ nhiều đến ít:
 | Đối chiếu ngẫu nhiên ít nhất 10 con số trên slide với file trong `reports/ket_qua/` | | | | ☐ |
 | Duyệt nội dung docs/01–08 và chỉnh theo ý kiến của nhóm | | | | ☐ |
 
-## 4. Hạn chế và sai sót của AI mà nhóm đã phát hiện
+## 4. Sai sót và giới hạn ghi nhận khi rà soát đầu ra AI
 
 | # | Sai sót | Phát hiện bằng cách nào | Đã xử lý |
 |---|---|---|---|
@@ -64,13 +58,13 @@ Ghi theo mức độ đóng góp của AI, từ nhiều đến ít:
 | 9 | Một DOI gợi ý từ trí nhớ (Qian 2021) không có trong Crossref | Kiểm tra trích dẫn | Xác nhận lại trên trang nhà xuất bản và PubMed Central trước khi dùng |
 | 10 | Nội dung ma trận bằng chứng (thiết kế, hạn chế của từng nghiên cứu) một phần dựa trên tóm tắt và hiểu biết chung của AI, chưa đối chiếu toàn văn | Ghi nhận giới hạn | Thêm cột để nhóm đánh dấu sau khi đọc toàn văn |
 
-Toàn bộ 13 điểm hiệu chỉnh nội dung khoa học có trong `claims/BANG_HIEU_CHINH.csv`.
+Xem đủ 13 điểm trong [bảng hiệu chỉnh](../claims/BANG_HIEU_CHINH.csv).
 
-**Hạn chế chung:** code chạy được chưa chắc đúng ý đồ phân tích. Lỗi có thể đến từ cả hai phía: lỗi solver trong code tuần 11 của nhóm được AI phát hiện, ngược lại ngưỡng Cook do AI chọn ban đầu lại không phù hợp. Vì vậy nhóm coi mọi đầu ra của AI là **bản nháp cần kiểm chứng**, không phải kết quả cuối.
+Kết quả chạy tự động cần được đối chiếu với thiết kế nghiên cứu. Ví dụ, Claude phát hiện lỗi solver trong mã tuần 11 của nhóm, còn ngưỡng Cook do Claude đề xuất ban đầu cần điều chỉnh sau khi mô hình gặp hiện tượng tách hoàn toàn.
 
 ## 5. Cam kết
 
-Nhóm cam kết: (1) không dùng AI để bịa trích dẫn hay số liệu; (2) mọi kết luận trong báo cáo có bằng chứng truy được trong repo; (3) hiểu và giải thích được toàn bộ phương pháp khi bảo vệ.
+Nhóm cam kết đối chiếu trích dẫn và số liệu với nguồn, gắn kết luận với minh chứng trong kho và giải thích được phương pháp khi bảo vệ.
 
 | Thành viên | Ký xác nhận | Ngày |
 |---|---|---|
